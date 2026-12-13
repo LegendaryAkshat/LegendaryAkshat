@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 48" width="141" height="48" role="img" aria-label="Portfolio">
+  <g shape-rendering="crispEdges">
+    <path fill="#20244d" d="M6 0H135v3h3v3h3v36h-3v3h-3v3H6v-3H3v-3H0V6h3V3h3z"/>
+    <path fill="#7058c6" d="M6 5H135v3h3v33h-3v3H6v-3H3V8h3z"/>
+    <path fill="#101735" stroke="#bd97ff" stroke-width="2" d="M7 3H134v3h3v31h-3v3H7v-3H4V6h3z"/>
+    <g transform="translate(11 12)">
+      <path stroke="#25234e" d="M2 2h7M1 3h1M9 3h1M1 4h1M9 4h9M1 5h1M18 5h1M1 6h1M4 6h13M18 6h1M1 7h1M4 7h1M16 7h1M18 7h1M1 8h1M4 8h1M16 8h1M18 8h1M1 9h1M4 9h1M16 9h1M18 9h1M1 10h18M0 11h1M19 11h1M0 12h1M19 12h1M0 13h1M19 13h1M0 14h1M19 14h1M0 15h1M19 15h1M0 16h1M19 16h1M1 17h18"/>
+      <path stroke="#ebf5ff" d="M2 3h1M2 4h1M2 5h1M2 6h1M2 7h1M5 7h11M2 8h1M5 8h1M2 9h1M5 9h2M15 9h1M1 11h1M1 12h1M1 13h1M1 14h1M1 15h1"/>
+      <path stroke="#e3d7ff" d="M3 3h5M15 8h1M7 9h8M2 11h16M12 15h3"/>
+      <path stroke="#bd97ff" d="M8 3h1M3 4h6M6 5h11M18 11h1M2 12h16M2 13h16M2 14h16M2 15h10M15 15h2"/>
+      <path stroke="#7058c6" d="M3 5h3M17 5h1M3 6h1M17 6h1M3 7h1M17 7h1M3 8h1M17 8h1M3 9h1M17 9h1M18 12h1M18 13h1M18 14h1M17 15h2M1 16h18"/>
+      <path stroke="#0b1129" d="M6 8h9"/>
+    </g>
+    <path fill="#bd97ff" transform="translate(120 16)" d="M0 0h10v10H7V5H5v2H3v2H1v2h-3V8h2V6h2V4h2V3H0z"/>
+  </g>
+  <text x="37" y="27" fill="#e3d7ff" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700">Portfolio</text>
+</svg>

@@ -20,7 +20,10 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .beacon { animation: blink 3s ease-in-out infinite }
+      .ring { animation: transmit 4s steps(4) infinite }
+      .outer { animation-delay: .45s }
       @keyframes blink { 50% { opacity: .25 } }
+      @keyframes transmit { 0%, 60%, 100% { opacity: .2 } 20% { opacity: 1 } }
     }
   </style>
   <rect width="480" height="58" fill="url(#sky)"/>
@@ -42,9 +45,26 @@
   <path fill="#121e4a" d="M0 31h60v4h18v2h24v5h31v2h30v3h16v2h27v1h16v1h-19v2h-8v2h9v3H0zM480 24h-48v6h-25v4h-25v3h-20v3h-10v3h-36v2h-12v2h-25v2h-12v2h18v2h-21v2h-6v3h222z"/>
   <path fill="#a7faff" d="M209 54h20v1h-20zM236 51h19v1h-19zM225 56h13v1h-13zM261 53h5v1h-5z"/>
   <path fill="#ffca85" d="M113 41h2v1h-2zM123 42h3v1h-3zM170 46h2v1h-2zM182 48h4v1h-4zM191 47h1v1h-1zM290 47h2v1h-2zM324 42h3v1h-3zM336 41h2v1h-2zM346 42h1v1h-1z"/>
+  <!-- Observatory above the western ridge -->
+  <g transform="translate(106 7)">
+    <path fill="#101435" d="M7 35v-6h3v-5h2v-6h6v6h2v5h4v6zM22 35V24h12v2h3v9z"/>
+    <path fill="#575997" d="M8 29h15v2H8zM11 25h8v2h-8zM21 24h13v2H21z"/>
+    <path fill="#ffbd7e" d="M10 31h2v2h-2zM14 31h2v2h-2zM25 27h2v3h-2zM29 27h2v3h-2z"/>
+    <path fill="#17183e" d="M2 2h4v2h2v2h2v2h2v2h3v2h2v2h2v2h3v2h3v2h2v2h-4v2H11v-2H8v-2H5v-3H3v-4H2z"/>
+    <path fill="#656ec5" d="M3 5h2v4h2v4h2v3h3v3h5v2h7v1H10v-2H7v-3H5v-4H3z"/>
+    <path fill="#bbadff" d="M4 5h2v3h2v3h2v3h3v2h2v2h4v2h5v1h-8v-2h-5v-2H9v-3H7v-3H5V9H4z"/>
+    <path fill="#fff1de" d="M3 2h2v2h2v2h2v2h2v2h2v2h3v2h2v2h3v2h3v2h-5v-2h-4v-2h-2v-2h-3v-3H8V9H6V6H4V4H3z"/>
+    <path fill="#858ee1" d="M7 5h8v1H7zM15 4h6V3h2v2h-8zM21 4h1v13h-1zM12 13h2v-2h2V9h2V7h2V5h2v2h-2v2h-2v2h-2v2h-2v2h-2z"/>
+    <path fill="#54ecdc" d="M20 2h4v4h-4z" class="beacon"/>
+    <path fill="#fff8e9" d="M22 2h2v2h-2z"/>
+  </g>
   <!-- Relay tower -->
   <path fill="#090e29" d="M371 13h1v8h2v2h-1v6h1v6h2v5h-3v-4h-3v4h-3v-5h2v-6h1v-6h-1v-2h2z"/>
   <path class="beacon" fill="#ff755f" d="M370 11h3v3h-3zM371 25h1v2h-1z"/>
+  <g fill="#ffaf94">
+    <path class="ring" d="M367 8h2v1h-2v2h-1v3h1v2h2v1h-2v-1h-1v-2h-1v-3h1V9h1zM376 8h-2v1h2v2h1v3h-1v2h-2v1h2v-1h1v-2h1v-3h-1V9h-1z"/>
+    <path class="ring outer" d="M366 5h2v1h-2v2h-2v2h-1v5h1v2h2v2h2v1h-2v-1h-2v-2h-1v-2h-1v-5h1V8h1V6h2zM377 5h-2v1h2v2h2v2h1v5h-1v2h-2v2h-2v1h2v-1h2v-2h1v-2h1v-5h-1V8h-1V6h-2z"/>
+  </g>
   <g fill="#080f28">
     <path d="M0 34h39v4h19v4h27v3h16v3h21v3h28v1h12v2h18v2h24v2H0zM480 31h-18v3h-21v4h-27v4h-19v3h-35v3h-24v3h-19v2h-13v2h-27v2h-20v1h223z"/>
     <use xlink:href="#pine" transform="translate(4 8) scale(1.4)"/>

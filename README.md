@@ -40,7 +40,12 @@ I’m **Akshat**, a computer science graduate based in India. I build tools in *
 
 ## <img src="assets/lab.svg" width="25" alt="" /> Architecture lab
 
-Follow each row from input to output. The dotted arrows show where I’d look first if a check failed.
+Follow each row from input to output. Dotted arrows show where I’d start debugging.
+
+<img src="assets/architecture.svg" width="100%" alt="RELIQ traces two programs that depend on TAXCALC. InsureIQ covers 181 of 201 test charges. The AAPL demo ends with $998.50 after six simulated fills." />
+
+<details>
+<summary><strong>Mermaid diagram and source code</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -81,12 +86,9 @@ flowchart LR
     class A3,B3,C3 trading
 ```
 
-<details>
-<summary><strong>Follow the checks into the code</strong></summary>
-
-- **RELIQ** builds a reverse index so it can walk from a changed program back to its callers. [Explore the payroll sample and traversal](https://github.com/LegendaryAkshat/Reliq-IDE/blob/main/demo/sample.mjs).
-- **InsureIQ** uses separate records to set the interval width and to measure coverage. [Inspect the evaluation by subgroup](https://github.com/LegendaryAkshat/InsureIQ/blob/main/docs/evaluation.json).
-- **AAPL** trains on expanding windows, then compares both models on the same unseen quotes. [Read the comparison script](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot/blob/main/compare_aapl.py).
+- **RELIQ** uses a [reverse index](https://github.com/LegendaryAkshat/Reliq-IDE/blob/main/demo/sample.mjs) to walk from a changed program back to its callers.
+- **InsureIQ** uses separate records to set the interval width and [measure coverage across groups](https://github.com/LegendaryAkshat/InsureIQ/blob/main/docs/evaluation.json).
+- **AAPL** uses [expanding training windows](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot/blob/main/compare_aapl.py) to select a model, then tests both candidates on the same unseen quotes.
 
 </details>
 
@@ -94,13 +96,13 @@ flowchart LR
 
 | Area | Tools I use |
 | :--- | :--- |
-| Languages | Python · Rust · TypeScript · JavaScript · SQL · Java · Bash |
-| Machine learning | XGBoost · SHAP · scikit-learn · NumPy · pandas |
-| Apps and APIs | FastAPI · Flask · React · Next.js · Streamlit · OpenAPI |
-| Storage | PostgreSQL · SQLite · MySQL |
-| Delivery | Docker · Linux · AWS · GitHub Actions · Git · Postman |
+| <img src="assets/toolchain/terminal.svg" width="28" align="middle" alt="" /> **Languages** | <kbd>Python</kbd> <kbd>Rust</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd> <kbd>Java</kbd> <kbd>Bash</kbd> |
+| <img src="assets/toolchain/chip.svg" width="28" align="middle" alt="" /> **Machine learning** | <kbd>XGBoost</kbd> <kbd>SHAP</kbd> <kbd>scikit-learn</kbd> <kbd>NumPy</kbd> <kbd>pandas</kbd> |
+| <img src="assets/toolchain/window.svg" width="28" align="middle" alt="" /> **Apps and APIs** | <kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Streamlit</kbd> <kbd>OpenAPI</kbd> |
+| <img src="assets/toolchain/storage.svg" width="28" align="middle" alt="" /> **Storage** | <kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>MySQL</kbd> |
+| <img src="assets/toolchain/rocket.svg" width="28" align="middle" alt="" /> **Delivery** | <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>AWS</kbd> <kbd>GitHub Actions</kbd> <kbd>Git</kbd> <kbd>Postman</kbd> |
 
-**Currently exploring** how to give AI agents useful context from dependency graphs and how to catch model drift after deployment.
+> **Currently exploring** how AI agents navigate code using dependency graphs and how to spot model drift.
 
 <details>
 <summary><strong>GitHub activity and languages</strong></summary>
@@ -115,8 +117,15 @@ flowchart LR
 
 ## <img src="assets/channel.svg" width="25" alt="" /> Open channel
 
-Working on a codebase that’s hard to navigate or a model that’s hard to explain? I’d love to hear what you’re building.
+<p align="center">
+  <strong>Working on a tricky codebase or a model that’s hard to explain?</strong><br/>
+  I’d love to hear what you’re building.
+</p>
 
-[**akshat143rc@gmail.com**](mailto:akshat143rc@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/legend-akshat/) &nbsp;·&nbsp; [Portfolio](https://legend-akshat.vercel.app/)
+<p align="center">
+  <a href="mailto:akshat143rc@gmail.com"><img src="assets/contact/email.svg" width="288" alt="akshat143rc@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/legend-akshat/"><img src="assets/contact/linkedin.svg" width="141" alt="LinkedIn" /></a>
+  <a href="https://legend-akshat.vercel.app/"><img src="assets/contact/portfolio.svg" width="141" alt="Portfolio" /></a>
+</p>
 
 <img src="assets/footer.svg" width="100%" alt="" />
