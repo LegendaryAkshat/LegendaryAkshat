@@ -1,98 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-label="RELIQ IDE — Mainframe COBOL and JCL dependency workbench">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">RELIQ IDE — A dependency explorer for COBOL and JCL</title>
+  <desc id="desc">In the payroll sample, PAYRUN calls NETPAY, which calls TAXCALC. The sources for BENEFIT and TAXTABLE are missing.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="100%" stop-color="#130f29"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
-      <stop offset="0%" stop-color="#42f5d1" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#42f5d1" stop-opacity="0"/>
+    <radialGradient id="sky" cx="87%" cy="110%" r="80%">
+      <stop stop-color="#136578"/>
+      <stop offset=".62" stop-color="#141b45"/>
+      <stop offset="1" stop-color="#0b102b"/>
     </radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-opacity="0.45"/>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#262f58" stroke-opacity=".6"/>
     </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#42f5d1"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-    </linearGradient>
   </defs>
+  <style>
+    text { font-family: 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; fill: #cbd3f8; font-size: 14px }
+    .accent { fill: #59f2dc }
+    .label { letter-spacing: 1.7px; font-weight: 700; font-size: 16px }
+    .name, .summary, .value { font-family: 'Segoe UI', system-ui, sans-serif }
+    .name { font-size: 46px; font-weight: 750; letter-spacing: -1.4px; fill: #fff6eb }
+    .summary { font-size: 18px }
+    .value { font-size: 27px; font-weight: 700; fill: #59f2dc; letter-spacing: -.6px }
+    .metrics { letter-spacing: .35px }
+    .stack rect { fill: #191f44; stroke: #3a4371 }
+    .stack text { fill: #edf0ff; text-anchor: middle }
+    .panel-title { font-weight: 700; letter-spacing: 1px; fill: #ebeaff }
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: twinkle 3.5s ease-in-out infinite }
+      @keyframes twinkle { 50% { opacity: .35 } }
+      .pulse { animation: trace 2.4s linear infinite }
+      @keyframes trace { to { stroke-dashoffset: -60 } }
+    }
+    @media (max-width: 560px) {
+      .panel, .summary, .stack { display: none }
+      .heading { transform: translate(-18px, -14px) scale(1.7) }
+      .metrics { transform: translate(-18px, -106px) scale(1.76) }
+      .metrics text:not(.value) { font-size: 15px }
+    }
+  </style>
 
-  <rect x="1" y="1" width="958" height="250" rx="16" fill="url(#bg)" stroke="#2a3954" stroke-width="1.5"/>
-  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#grid)"/>
-  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#glow)"/>
-  <rect x="1" y="28" width="4" height="196" rx="2" fill="#42f5d1"/>
-
-  <!-- Left column -->
-  <rect x="32" y="24" width="194" height="22" rx="11" fill="#0f1d2e" stroke="#244057"/>
-  <text x="44" y="39" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#42f5d1" letter-spacing="1">MODULE 01 · LEGACY AST</text>
-
-  <text x="32" y="84" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">RELIQ IDE</text>
-  <text x="32" y="109" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#cbd5e1">COBOL &amp; JCL dependency indexing and change-impact traversal.</text>
-
-  <!-- KPI strip -->
-  <g transform="translate(32, 130)">
-    <text x="0" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#42f5d1">5</text>
-    <text x="0" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">PROGRAMS</text>
-
-    <line x1="112" y1="4" x2="112" y2="42" stroke="#24314a"/>
-    <text x="132" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#a78bfa">2</text>
-    <text x="132" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">AFFECTED CALLERS</text>
-
-    <line x1="294" y1="4" x2="294" y2="42" stroke="#24314a"/>
-    <text x="314" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#fbbf24">2</text>
-    <text x="314" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">UNRESOLVED DEPS</text>
+  <rect x="1" y="1" width="958" height="274" rx="12" fill="url(#sky)" stroke="#343e72" stroke-width="2"/>
+  <g fill="#91a3ff" opacity=".6">
+    <path d="M336 20h2v2h-2zM410 52h3v3h-3zM365 74h2v2h-2zM464 32h2v2h-2zM519 109h2v2h-2zM485 146h3v3h-3zM521 210h3v3h-3zM549 81h2v2h-2zM458 260h2v2h-2zM943 202h3v3h-3zM784 12h3v3h-3zM602 262h3v3h-3z"/>
+    <path d="M502 50h3v6h6v3h-6v6h-3v-6h-6v-3h6zM536 19h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#c9daff" class="spark"/>
   </g>
 
-  <!-- Tech pills -->
-  <g transform="translate(32, 198)">
-    <rect x="0" y="0" width="58" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="14" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">Rust</text>
-
-    <rect x="66" y="0" width="64" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="79" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">React</text>
-
-    <rect x="138" y="0" width="96" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="149" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#a78bfa">COBOL / JCL</text>
-
-    <text x="256" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#42f5d1">OPEN REPO -&gt;</text>
+  <g class="heading">
+    <path class="accent" d="M43 23h4v5h4v4h5v4h-5v4h-4v5h-4v-5h-4v-4h-5v-4h5v-4h4z"/>
+    <path d="M43 32h4v4h-4z" fill="#fff"/>
+    <text class="label accent" x="68" y="40">01 / DEVELOPER TOOLS</text>
+    <text class="name" x="32" y="95">RELIQ IDE</text>
+    <text class="summary" x="34" y="125">A dependency explorer for COBOL and JCL</text>
   </g>
 
-  <!-- Right dependency graph panel -->
-  <g transform="translate(590, 24)">
-    <rect x="0" y="0" width="338" height="204" rx="12" fill="#050811" stroke="#24314a"/>
-    <line x1="0" y1="30" x2="338" y2="30" stroke="#1b263b"/>
-    <text x="14" y="20" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">IMPACT GRAPH // TRANSITIVE TRACE</text>
-    <circle cx="318" cy="15" r="3.5" fill="#42f5d1">
-      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
+  <g class="metrics">
+    <path d="M151 157v45M348 157v45" stroke="#404870"/>
+    <text class="value" x="34" y="178">5</text>
+    <text x="34" y="201">PROGRAMS</text>
+    <text class="value" x="173" y="178">2</text>
+    <text x="173" y="201">AFFECTED CALLERS</text>
+    <text class="value" x="370" y="178">2</text>
+    <text x="370" y="201">UNRESOLVED CALLS</text>
+  </g>
+  <g class="stack">
+    <rect x="34" y="224" width="58" height="28" rx="5"/>
+    <text x="63" y="243">Rust</text>
+    <rect x="101" y="224" width="66" height="28" rx="5"/>
+    <text x="134" y="243">Tauri</text>
+    <rect x="176" y="224" width="66" height="28" rx="5"/>
+    <text x="209" y="243">React</text>
+    <rect x="251" y="224" width="109" height="28" rx="5"/>
+    <text x="305.5" y="243">TypeScript</text>
+    <rect x="369" y="224" width="75" height="28" rx="5"/>
+    <text x="406.5" y="243">SQLite</text>
+  </g>
 
-    <!-- Edges -->
-    <path d="M 96 76 C 122 76, 122 106, 146 106" fill="none" stroke="#42f5d1" stroke-width="2" stroke-opacity="0.8"/>
-    <path d="M 96 142 C 122 142, 122 106, 146 106" fill="none" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.75"/>
-    <path d="M 218 106 C 238 106, 238 74, 254 74" fill="none" stroke="#42f5d1" stroke-width="1.8" stroke-opacity="0.8"/>
-    <path d="M 218 106 C 238 106, 238 144, 254 144" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-dasharray="4 3"/>
-
-    <!-- Travelling signal dot -->
-    <circle r="3" fill="#42f5d1">
-      <animateMotion dur="2.8s" repeatCount="indefinite" path="M 96 76 C 122 76, 122 106, 146 106 L 218 106 C 238 106, 238 74, 254 74"/>
-    </circle>
-
-    <!-- Nodes -->
-    <rect x="16" y="60" width="80" height="32" rx="7" fill="#0f1d2e" stroke="#42f5d1" stroke-width="1.3"/>
-    <text x="26" y="80" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#f8fafc">JCL:PAY01</text>
-
-    <rect x="16" y="126" width="80" height="32" rx="7" fill="#13172b" stroke="#a78bfa" stroke-width="1.3"/>
-    <text x="26" y="146" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#f8fafc">JCL:AUD02</text>
-
-    <rect x="146" y="90" width="72" height="32" rx="7" fill="#102533" stroke="#42f5d1" stroke-width="1.6"/>
-    <text x="155" y="110" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#42f5d1">PGM:CORE</text>
-
-    <rect x="254" y="58" width="68" height="32" rx="7" fill="#0f1d2e" stroke="#42f5d1" stroke-width="1.2"/>
-    <text x="263" y="78" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">CPY:RATE</text>
-
-    <rect x="254" y="128" width="68" height="32" rx="7" fill="#231910" stroke="#fbbf24" stroke-dasharray="4 2" stroke-width="1.3"/>
-    <text x="263" y="148" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#fbbf24">UNRES:2</text>
-
-    <text x="16" y="188" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">rev_meta: verified · blast radius traced</text>
+  <!-- Call paths from Reliq-IDE/demo/sample.mjs. The two dashed edges have no source file. -->
+  <g class="panel" transform="translate(560 24)">
+    <rect width="374" height="228" rx="9" fill="#080e27" stroke="#485383"/>
+    <rect y="40" width="374" height="178" fill="url(#grid)"/>
+    <path d="M0 40h374" stroke="#333c63"/>
+    <text class="panel-title" x="18" y="26">PAYROLL / CALL GRAPH</text>
+    <path d="M339 25v-5h4v5zM346 25V16h4v9zM353 25V12h4v13z" class="accent spark"/>
+    <g fill="none" stroke="#479599" stroke-width="2.5">
+      <path d="M102 87h43M227 87h43"/>
+      <path d="M102 87h43M227 87h43" stroke="#93fff4" stroke-dasharray="7 23" class="pulse"/>
+      <path d="M186 104v36M311 104v36" stroke="#ffb082" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <path d="M138 82l7 5-7 5zM263 82l7 5-7 5z" class="accent"/>
+    <g stroke="#59f2dc" fill="#102f43">
+      <rect x="16" y="70" width="86" height="34" rx="5"/>
+      <rect x="145" y="70" width="82" height="34" rx="5"/>
+      <rect x="270" y="70" width="84" height="34" rx="5" fill="#59f2dc"/>
+    </g>
+    <g stroke="#ffa575" stroke-dasharray="4 3" fill="#302038">
+      <rect x="141" y="140" width="90" height="32" rx="5"/>
+      <rect x="265" y="140" width="92" height="32" rx="5"/>
+    </g>
+    <g text-anchor="middle" font-weight="bold">
+      <text class="accent" x="59" y="92">PAYRUN</text>
+      <text class="accent" x="186" y="92">NETPAY</text>
+      <text x="312" y="92" style="fill:#0b1831">TAXCALC</text>
+      <text x="186" y="161" style="fill:#ffc294">BENEFIT</text>
+      <text x="311" y="161" style="fill:#ffc294">TAXTABLE</text>
+    </g>
+    <path d="M19 205h24" stroke="#59f2dc" stroke-width="2"/>
+    <path d="M171 205h24" stroke="#ffb082" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="52" y="210">Call path</text>
+    <text x="205" y="210">Missing source</text>
   </g>
 </svg>

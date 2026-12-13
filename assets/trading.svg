@@ -1,90 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-label="AAPL Paper Trading Bot — Expanding-window ML signal validation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">AAPL Paper Trading Bot — Model comparison on 62 held-out hourly quotes</title>
+  <desc id="desc">Signal accuracy improved from 30.6% to 41.9%. The new model returned +0.407% after simulated costs. The separate synthetic demo compares costs over twelve quotes.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="100%" stop-color="#130f29"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
-      <stop offset="0%" stop-color="#42f5d1" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#42f5d1" stop-opacity="0"/>
+    <radialGradient id="sky" cx="87%" cy="110%" r="80%">
+      <stop stop-color="#8b4159"/>
+      <stop offset=".62" stop-color="#141b45"/>
+      <stop offset="1" stop-color="#0b102b"/>
     </radialGradient>
-    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#42f5d1" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#42f5d1" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-opacity="0.45"/>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#262f58" stroke-opacity=".6"/>
     </pattern>
   </defs>
+  <style>
+    text { font-family: 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; fill: #cbd3f8; font-size: 14px }
+    .accent { fill: #ffb68d }
+    .label { letter-spacing: 1.7px; font-weight: 700; font-size: 16px }
+    .name, .summary, .value { font-family: 'Segoe UI', system-ui, sans-serif }
+    .name { font-size: 40px; font-weight: 750; letter-spacing: -1.4px; fill: #fff6eb }
+    .summary { font-size: 18px }
+    .value { font-size: 27px; font-weight: 700; fill: #ffb68d; letter-spacing: -.6px }
+    .metrics { letter-spacing: .35px }
+    .stack rect { fill: #191f44; stroke: #3a4371 }
+    .stack text { fill: #edf0ff; text-anchor: middle }
+    .panel-title { font-weight: 700; letter-spacing: 1px; fill: #ebeaff }
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: twinkle 3.5s ease-in-out infinite }
+      @keyframes twinkle { 50% { opacity: .35 } }
+    }
+    @media (max-width: 560px) {
+      .panel, .summary, .stack { display: none }
+      .heading { transform: translate(-18px, -14px) scale(1.7) }
+      .metrics { transform: translate(-18px, -106px) scale(1.76) }
+      .metrics text:not(.value) { font-size: 15px }
+    }
+  </style>
 
-  <rect x="1" y="1" width="958" height="250" rx="16" fill="url(#bg)" stroke="#2a3954" stroke-width="1.5"/>
-  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#grid)"/>
-  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#glow)"/>
-  <rect x="1" y="28" width="4" height="196" rx="2" fill="#42f5d1"/>
-
-  <!-- Left column -->
-  <rect x="32" y="24" width="218" height="22" rx="11" fill="#0f1d2e" stroke="#244057"/>
-  <text x="44" y="39" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#42f5d1" letter-spacing="1">MODULE 03 · QUANTITATIVE ML</text>
-
-  <text x="32" y="84" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="800" fill="#f8fafc">AAPL Paper Trading Bot</text>
-  <text x="32" y="109" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#cbd5e1">Expanding-window validation, cost-aware fills &amp; reconciliation.</text>
-
-  <!-- KPI strip -->
-  <g transform="translate(32, 130)">
-    <text x="0" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#42f5d1">41.9%</text>
-    <text x="0" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">ACCURACY (FROM 30.6%)</text>
-
-    <line x1="168" y1="4" x2="168" y2="42" stroke="#24314a"/>
-    <text x="188" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#a78bfa">62</text>
-    <text x="188" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">HELD-OUT SAMPLES</text>
-
-    <line x1="324" y1="4" x2="324" y2="42" stroke="#24314a"/>
-    <text x="344" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#42f5d1">+0.407%</text>
-    <text x="344" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">SIMULATED RETURN</text>
+  <rect x="1" y="1" width="958" height="274" rx="12" fill="url(#sky)" stroke="#343e72" stroke-width="2"/>
+  <g fill="#91a3ff" opacity=".6">
+    <path d="M336 20h2v2h-2zM410 52h3v3h-3zM365 74h2v2h-2zM464 32h2v2h-2zM519 109h2v2h-2zM485 146h3v3h-3zM521 210h3v3h-3zM549 81h2v2h-2zM458 260h2v2h-2zM943 202h3v3h-3zM784 12h3v3h-3zM602 262h3v3h-3z"/>
+    <path d="M502 50h3v6h6v3h-6v6h-3v-6h-6v-3h6zM536 19h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#c9daff" class="spark"/>
   </g>
 
-  <!-- Tech pills -->
-  <g transform="translate(32, 198)">
-    <rect x="0" y="0" width="66" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="11" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">Python</text>
-
-    <rect x="74" y="0" width="68" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="86" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#42f5d1">Alpaca</text>
-
-    <rect x="150" y="0" width="68" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
-    <text x="162" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#a78bfa">SQLite</text>
-
-    <text x="238" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#42f5d1">OPEN REPO -&gt;</text>
+  <g class="heading">
+    <path class="accent" d="M43 23h4v5h4v4h5v4h-5v4h-4v5h-4v-5h-4v-4h-5v-4h5v-4h4z"/>
+    <path d="M43 32h4v4h-4z" fill="#fff"/>
+    <text class="label accent" x="68" y="40">03 / PAPER TRADING</text>
+    <text class="name" x="32" y="95">AAPL Paper Trading Bot</text>
+    <text class="summary" x="34" y="125">Model comparison on 62 held-out hourly quotes</text>
   </g>
 
-  <!-- Right walk-forward curve panel -->
-  <g transform="translate(590, 24)">
-    <rect x="0" y="0" width="338" height="204" rx="12" fill="#050811" stroke="#24314a"/>
-    <line x1="0" y1="30" x2="338" y2="30" stroke="#1b263b"/>
-    <text x="14" y="20" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">WALK-FORWARD // PAPER LEDGER</text>
-    <circle cx="318" cy="15" r="3.5" fill="#42f5d1">
-      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
+  <g class="metrics">
+    <path d="M177 157v45M347 157v45" stroke="#404870"/>
+    <text class="value" x="34" y="178">30.6%</text>
+    <text x="34" y="201">BASE ACCURACY</text>
+    <text class="value" x="199" y="178">41.9%</text>
+    <text x="199" y="201">NEW ACCURACY</text>
+    <text class="value" x="369" y="178">+0.407%</text>
+    <text x="369" y="201">SIM. RETURN</text>
+  </g>
+  <g class="stack">
+    <rect x="34" y="224" width="75" height="28" rx="5"/>
+    <text x="71.5" y="243">Python</text>
+    <rect x="118" y="224" width="84" height="28" rx="5"/>
+    <text x="160" y="243">XGBoost</text>
+    <rect x="211" y="224" width="75" height="28" rx="5"/>
+    <text x="248.5" y="243">Alpaca</text>
+    <rect x="295" y="224" width="75" height="28" rx="5"/>
+    <text x="332.5" y="243">SQLite</text>
+    <rect x="379" y="224" width="101" height="28" rx="5"/>
+    <text x="429.5" y="243">Streamlit</text>
+  </g>
 
-    <!-- Chart grid lines -->
-    <line x1="18" y1="68" x2="320" y2="68" stroke="#1b263b" stroke-dasharray="3 4"/>
-    <line x1="18" y1="104" x2="320" y2="104" stroke="#1b263b" stroke-dasharray="3 4"/>
-    <line x1="18" y1="140" x2="320" y2="140" stroke="#334155" stroke-dasharray="4 3"/>
-
-    <!-- Baseline vs signal curve -->
-    <path d="M 18 140 L 66 136 L 116 128 L 166 112 L 216 116 L 268 82 L 320 66 L 320 156 L 18 156 Z" fill="url(#areaGrad)"/>
-    <path d="M 18 140 L 66 136 L 116 128 L 166 112 L 216 116 L 268 82 L 320 66" fill="none" stroke="#42f5d1" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-
-    <!-- Animated probe -->
-    <circle r="4" fill="#a78bfa" stroke="#f8fafc" stroke-width="1.2">
-      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 18 140 L 66 136 L 116 128 L 166 112 L 216 116 L 268 82 L 320 66"/>
-    </circle>
-
-    <!-- Annotations -->
-    <rect x="20" y="42" width="128" height="22" rx="6" fill="#0d1526" stroke="#244057"/>
-    <text x="30" y="57" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#42f5d1">30.6% -&gt; 41.9%</text>
-
-    <line x1="16" y1="166" x2="322" y2="166" stroke="#1b263b"/>
-    <text x="16" y="186" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">sim after costs · not live financial advice</text>
+  <!-- Agentic-AI-Trading-Bot/docs/replay.json, one point per quote for the 0 and 10 bps runs. -->
+  <g class="panel" transform="translate(560 24)">
+    <rect width="374" height="228" rx="9" fill="#080e27" stroke="#485383"/>
+    <rect y="40" width="374" height="178" fill="url(#grid)"/>
+    <path d="M0 40h374" stroke="#333c63"/>
+    <text class="panel-title" x="18" y="26">SYNTHETIC REPLAY / EQUITY</text>
+    <path d="M339 25v-5h4v5zM346 25V16h4v9zM353 25V12h4v13z" class="accent spark"/>
+    <g stroke="#3f476a" stroke-dasharray="4 4">
+      <path d="M68 65h286M68 122h286M68 160h286"/>
+    </g>
+    <g text-anchor="end">
+      <text x="58" y="70">$1,003</text>
+      <text x="58" y="127">$1,000</text>
+      <text x="58" y="165">$998</text>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linejoin="round">
+      <path d="M68 122L94 122L120 65L146 84L172 84L198 84L224 141L250 141L276 141L302 84L328 103L354 122" stroke="#a4b6fd" stroke-dasharray="5 4"/>
+      <path d="M68 122L94 126.75L120 69.75L146 93.5L172 93.5L198 98.25L224 160L250 160L276 164.75L302 107.75L328 126.75L354 150.5" stroke="#ffb68d"/>
+    </g>
+    <circle cx="354" cy="122" r="4" fill="#a4b6fd"/>
+    <circle cx="354" cy="150.5" r="8" opacity=".25" class="accent"/>
+    <circle cx="354" cy="150.5" r="4" class="accent"/>
+    <path d="M20 204h26" stroke="#a4b6fd" stroke-width="3" stroke-dasharray="6 4"/>
+    <path d="M169 204h26" stroke="#ffb68d" stroke-width="3"/>
+    <text x="55" y="209">No cost</text>
+    <text x="204" y="209">10 bps per fill</text>
   </g>
 </svg>

@@ -1,165 +1,122 @@
-<div align="center">
+<p align="center">
+  <img src="assets/observatory.png" width="100%" alt="Akshat Yadav · Machine learning and backend systems · Legendary OS" />
+</p>
 
-<img src="assets/boot.svg" alt="Legendary OS engineering workspace — Akshat Yadav" width="100%" />
+<p align="center">
+  <a href="https://legend-akshat.vercel.app/"><strong>Portfolio</strong></a> ✦
+  <a href="https://github.com/LegendaryAkshat?tab=repositories"><strong>Repos</strong></a> ✦
+  <a href="https://www.linkedin.com/in/legend-akshat/"><strong>LinkedIn</strong></a> ✦
+  <a href="mailto:akshat143rc@gmail.com"><strong>Email</strong></a>
+</p>
 
-<br/>
+I’m **Akshat**, a computer science graduate based in India. I build tools in **Python** and **Rust** that let you trace a result back to the code, data, or model behind it.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=42f5d1&labelColor=0f172a&color=42f5d1)](https://legend-akshat.vercel.app/)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-0f172a?style=for-the-badge&logo=github&logoColor=f8fafc&labelColor=0f172a&color=a78bfa)](https://github.com/LegendaryAkshat?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&labelColor=0f172a&color=1e293b)](https://www.linkedin.com/in/legend-akshat/)
-[![Email](https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0f172a&color=1e293b)](mailto:akshat143rc@gmail.com)
-
-</div>
-
----
-
-## `/01` — Mission control
-
-<table>
-<tr>
-<td width="54%" valign="top">
-
-I am a computer science graduate building software at the intersection of **machine learning**, **backend engineering**, and **legacy-system analysis**. I focus on turning opaque pipelines and complex codebases into measurable, inspectable systems.
-
-```yaml
-operator: LegendaryAkshat
-base: India
-primary_language: Python
-focus: [AI/ML, backend, developer tools, automation]
-exploring: [agentic AI, RAG, distributed systems, modernization]
-principle: "Measure it. Explain it. Make it reproducible."
-```
-
-</td>
-<td width="46%" valign="top">
-
-**Operating principles**
-
-- <kbd>01</kbd> **Traceable by default**<br/>
-  <sub>Index dependencies, persist metadata, and surface unresolved edges instead of hiding failures.</sub>
-- <kbd>02</kbd> **Calibrated &amp; explainable ML**<br/>
-  <sub>Pair point predictions with coverage intervals, SHAP attributions, and realistic cost assumptions.</sub>
-- <kbd>03</kbd> **Reproducible delivery**<br/>
-  <sub>Validate assumptions on held-out windows and back APIs with containerized stacks and automated CI checks.</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## `/02` — Project modules
+## <img src="assets/modules.svg" width="25" alt="" /> Project modules
 
 <a href="https://github.com/LegendaryAkshat/Reliq-IDE">
-  <img src="assets/reliq.svg" alt="RELIQ IDE — COBOL and JCL dependency workbench" width="100%" />
+  <img src="assets/reliq.svg" width="100%" alt="RELIQ IDE · COBOL and JCL dependency explorer. The payroll sample has 5 programs, 2 callers affected by TAXCALC and 2 unresolved calls." />
 </a>
 
-> Indexes COBOL and JCL source trees, traces direct and transitive blast radii, and surfaces unresolved references alongside revision and index metadata.  
-> **Links:** <a href="https://github.com/LegendaryAkshat/Reliq-IDE"><kbd>Repository</kbd></a> · <a href="https://legendaryakshat.github.io/Reliq-IDE/"><kbd>Interactive Demo</kbd></a>
+> **What depends on `TAXCALC`?** Select it in the payroll demo. `NETPAY` calls it directly, and `PAYRUN` calls `NETPAY`. RELIQ takes you to each call site and flags the missing `TAXTABLE` source.<br/>
+> [**Repository**](https://github.com/LegendaryAkshat/Reliq-IDE) &nbsp;·&nbsp; [**Interactive demo →**](https://legendaryakshat.github.io/Reliq-IDE/)
 
 <br/>
 
 <a href="https://github.com/LegendaryAkshat/InsureIQ">
-  <img src="assets/insure.svg" alt="InsureIQ — Explainable medical-cost prediction" width="100%" />
+  <img src="assets/insure.svg" width="100%" alt="InsureIQ · Explainable medical cost estimates. On 201 held-out records, interval coverage was 90.05% and mean absolute error was $2,629.69." />
 </a>
 
-> Explainable medical-cost prediction stack pairing XGBoost and SHAP attributions with prediction intervals (`90.05%` coverage, `$2,629.69` MAE on `201` held-out samples), PostgreSQL, Next.js, and automated CI tests.  
-> **Links:** <a href="https://github.com/LegendaryAkshat/InsureIQ"><kbd>Repository</kbd></a> · <a href="https://legendaryakshat.github.io/InsureIQ-Demo/"><kbd>Interactive Demo</kbd></a>
+> **How much does age change an estimate?** Compare two profiles that differ only in age. In [held-out testing](https://github.com/LegendaryAkshat/InsureIQ/blob/main/docs/results.md), the model’s prediction intervals contained **181 of 201** actual medical charges.<br/>
+> [**Repository**](https://github.com/LegendaryAkshat/InsureIQ) &nbsp;·&nbsp; [**Interactive demo →**](https://legendaryakshat.github.io/InsureIQ-Demo/compare/)
 
 <br/>
 
 <a href="https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot">
-  <img src="assets/trading.svg" alt="AAPL Paper Trading Bot — Quantitative ML simulation" width="100%" />
+  <img src="assets/trading.svg" width="100%" alt="AAPL Paper Trading Bot · On 62 held-out observations, signal accuracy rose from 30.6% to 41.9%. The candidate returned +0.407% in simulation after costs." />
 </a>
 
-> Walk-forward paper trading pipeline with signal accuracy improving from `30.6%` to `41.9%` across `62` held-out samples and `+0.407%` simulated return after costs *(simulated paper-trading results, not live investment performance)*.  
-> **Links:** <a href="https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot"><kbd>Repository</kbd></a> · <a href="https://legendaryakshat.github.io/Agentic-AI-Trading-Bot/"><kbd>Interactive Demo</kbd></a>
+> **What do six fills cost?** Raise the cost per fill from 0 to 10 basis points in the synthetic replay. Ending equity drops from `$1,000` to `$998.50`. The separate [model comparison](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot#compare-an-aapl-challenger) also uses simulated trades.<br/>
+> [**Repository**](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot) &nbsp;·&nbsp; [**Interactive demo →**](https://legendaryakshat.github.io/Agentic-AI-Trading-Bot/#cost)
 
----
+## <img src="assets/lab.svg" width="25" alt="" /> Architecture lab
 
-## `/03` — Architecture lab
-
-How inputs move from raw artifacts to verifiable outputs across my projects:
+Follow each row from input to output. The dotted arrows show where I’d look first if a check failed.
 
 ```mermaid
 flowchart LR
     subgraph Input["1 · Ingestion"]
-        A1["COBOL / JCL Source"]
-        A2["Tabular & Market Data"]
+        A1["COBOL + JCL"]
+        A2["Medical charges"]
+        A3["Quotes + news"]
     end
 
-    subgraph Engine["2 · Analysis & Modeling"]
-        B1["Normalize & Index AST"]
-        B2["Feature & Model Pipeline"]
+    subgraph Engine["2 · Analysis & modeling"]
+        B1["Build call graph"]
+        B2["Fit + calibrate"]
+        B3["Simulate trades"]
     end
 
-    subgraph Verify["3 · Verification & Output"]
-        C1["CI, Reconciliation & Calibration"]
-        C2["SHAP, Intervals & Impact Reports"]
+    subgraph Verify["3 · Verification & output"]
+        C1["Trace callers"]
+        C2["Check coverage"]
+        C3["Reconcile fills"]
     end
 
     A1 --> B1 --> C1
-    A2 --> B2 --> C1
-    C1 --> C2
-    C2 -. "feedback & drift checks" .-> B1
-    C2 -. "feedback & drift checks" .-> B2
+    A2 --> B2 --> C2
+    A3 --> B3 --> C3
+    C1 -.-> B1
+    C2 -.-> B2
+    C3 -.-> B3
+
+    style Input fill:#101630,stroke:#444e7e,color:#ecebff
+    style Engine fill:#101630,stroke:#444e7e,color:#ecebff
+    style Verify fill:#101630,stroke:#444e7e,color:#ecebff
+    linkStyle default stroke:#8693bf,stroke-width:1.5px
+    classDef reliq fill:#10343e,stroke:#52e6d4,color:#c1fff7
+    classDef insure fill:#2d2552,stroke:#b59aff,color:#eee5ff
+    classDef trading fill:#412936,stroke:#ffae82,color:#ffe2cc
+    class A1,B1,C1 reliq
+    class A2,B2,C2 insure
+    class A3,B3,C3 trading
 ```
 
----
-
-## `/04` — Toolchain
-
-| Layer | Stack |
-|---|---|
-| **Core** | ![Python](https://img.shields.io/badge/Python-0d1526?style=flat-square&logo=python&logoColor=42f5d1) ![Rust](https://img.shields.io/badge/Rust-0d1526?style=flat-square&logo=rust&logoColor=f8fafc) ![Java](https://img.shields.io/badge/Java-0d1526?style=flat-square&logo=openjdk&logoColor=a78bfa) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1526?style=flat-square&logo=typescript&logoColor=42f5d1) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1526?style=flat-square&logo=javascript&logoColor=fbbf24) ![SQL](https://img.shields.io/badge/SQL-0d1526?style=flat-square&logo=postgresql&logoColor=a78bfa) ![Bash](https://img.shields.io/badge/Bash-0d1526?style=flat-square&logo=gnubash&logoColor=42f5d1) |
-| **ML &amp; Data** | ![XGBoost](https://img.shields.io/badge/XGBoost-0d1526?style=flat-square&logoColor=42f5d1) ![SHAP](https://img.shields.io/badge/SHAP-0d1526?style=flat-square&logoColor=a78bfa) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1526?style=flat-square&logo=scikitlearn&logoColor=42f5d1) ![NumPy](https://img.shields.io/badge/NumPy-0d1526?style=flat-square&logo=numpy&logoColor=a78bfa) ![Pandas](https://img.shields.io/badge/Pandas-0d1526?style=flat-square&logo=pandas&logoColor=f8fafc) |
-| **Applications** | ![FastAPI](https://img.shields.io/badge/FastAPI-0d1526?style=flat-square&logo=fastapi&logoColor=42f5d1) ![Flask](https://img.shields.io/badge/Flask-0d1526?style=flat-square&logo=flask&logoColor=f8fafc) ![React](https://img.shields.io/badge/React-0d1526?style=flat-square&logo=react&logoColor=42f5d1) ![Next.js](https://img.shields.io/badge/Next.js-0d1526?style=flat-square&logo=nextdotjs&logoColor=f8fafc) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1526?style=flat-square&logo=streamlit&logoColor=a78bfa) |
-| **Persistence** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1526?style=flat-square&logo=postgresql&logoColor=42f5d1) ![MySQL](https://img.shields.io/badge/MySQL-0d1526?style=flat-square&logo=mysql&logoColor=a78bfa) ![SQLite](https://img.shields.io/badge/SQLite-0d1526?style=flat-square&logo=sqlite&logoColor=42f5d1) |
-| **Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-0d1526?style=flat-square&logoColor=fbbf24) ![Google Cloud](https://img.shields.io/badge/GCP_Fundamentals-0d1526?style=flat-square&logo=googlecloud&logoColor=42f5d1) ![Docker](https://img.shields.io/badge/Docker-0d1526?style=flat-square&logo=docker&logoColor=42f5d1) ![Linux](https://img.shields.io/badge/Linux-0d1526?style=flat-square&logo=linux&logoColor=f8fafc) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1526?style=flat-square&logo=githubactions&logoColor=a78bfa) |
-| **Engineering** | `Git` · `Postman` · `OpenAPI` · `Automated Testing` |
-| **Exploration** | `Ollama` · `C/C++ Fundamentals` · `COBOL/JCL Source Analysis` |
-
 <details>
-<summary><b>Active learning roadmap</b></summary>
+<summary><strong>Follow the checks into the code</strong></summary>
 
-- Agentic AI workflows and retrieval-augmented generation (RAG)
-- Distributed systems and scalable system design
-- MLOps, model calibration, and evaluation pipelines
-- Legacy-to-cloud modernization patterns
+- **RELIQ** builds a reverse index so it can walk from a changed program back to its callers. [Explore the payroll sample and traversal](https://github.com/LegendaryAkshat/Reliq-IDE/blob/main/demo/sample.mjs).
+- **InsureIQ** uses separate records to set the interval width and to measure coverage. [Inspect the evaluation by subgroup](https://github.com/LegendaryAkshat/InsureIQ/blob/main/docs/evaluation.json).
+- **AAPL** trains on expanding windows, then compares both models on the same unseen quotes. [Read the comparison script](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot/blob/main/compare_aapl.py).
 
 </details>
 
----
+## <img src="assets/tools.svg" width="25" alt="" /> Toolchain
 
-## `/05` — Repository telemetry
+| Area | Tools I use |
+| :--- | :--- |
+| Languages | Python · Rust · TypeScript · JavaScript · SQL · Java · Bash |
+| Machine learning | XGBoost · SHAP · scikit-learn · NumPy · pandas |
+| Apps and APIs | FastAPI · Flask · React · Next.js · Streamlit · OpenAPI |
+| Storage | PostgreSQL · SQLite · MySQL |
+| Delivery | Docker · Linux · AWS · GitHub Actions · Git · Postman |
 
-<table>
-<tr>
-<td width="50%" align="center">
-  <img width="100%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=LegendaryAkshat&amp;show_icons=true&amp;hide_border=true&amp;bg_color=070b16&amp;title_color=42f5d1&amp;text_color=cbd5e1&amp;icon_color=a78bfa" />
-</td>
-<td width="50%" align="center">
-  <img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=LegendaryAkshat&amp;hide_border=true&amp;background=070b16&amp;stroke=24314a&amp;ring=42f5d1&amp;fire=a78bfa&amp;currStreakLabel=42f5d1&amp;sideLabels=cbd5e1&amp;currStreakNum=f8fafc&amp;sideNums=f8fafc&amp;dates=94a3b8" />
-</td>
-</tr>
-</table>
+**Currently exploring** how to give AI agents useful context from dependency graphs and how to catch model drift after deployment.
 
-<div align="center">
-  <img width="58%" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=LegendaryAkshat&amp;hide_border=true&amp;bg_color=070b16&amp;title_color=42f5d1&amp;text_color=cbd5e1&amp;icon_color=a78bfa&amp;layout=compact&amp;langs_count=8" />
-</div>
+<details>
+<summary><strong>GitHub activity and languages</strong></summary>
 
----
+<p align="center">
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=LegendaryAkshat&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b102b&amp;title_color=5bf0d9&amp;text_color=e2e5ff&amp;icon_color=b69afa" />
+  <img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=LegendaryAkshat&amp;hide_border=true&amp;background=0b102b&amp;stroke=343959&amp;ring=5bf0d9&amp;fire=ffae82&amp;currStreakLabel=5bf0d9&amp;sideLabels=e2e5ff&amp;currStreakNum=fff6e9&amp;sideNums=fff6e9&amp;dates=b6bfdf" />
+  <img width="58%" alt="Most used languages in public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=LegendaryAkshat&amp;hide_border=true&amp;bg_color=0b102b&amp;title_color=5bf0d9&amp;text_color=e2e5ff&amp;layout=compact&amp;langs_count=8" />
+</p>
 
-## `/06` — Open channel
+</details>
 
-Interested in collaborating on **applied AI systems**, **developer tooling**, or **reliable backend engineering**?
+## <img src="assets/channel.svg" width="25" alt="" /> Open channel
 
-- Browse code &amp; experiments: [github.com/LegendaryAkshat](https://github.com/LegendaryAkshat?tab=repositories)
-- View portfolio: [legend-akshat.vercel.app](https://legend-akshat.vercel.app/)
-- Connect directly: [LinkedIn](https://www.linkedin.com/in/legend-akshat/) · [akshat143rc@gmail.com](mailto:akshat143rc@gmail.com)
+Working on a codebase that’s hard to navigate or a model that’s hard to explain? I’d love to hear what you’re building.
 
-<div align="center">
+[**akshat143rc@gmail.com**](mailto:akshat143rc@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/legend-akshat/) &nbsp;·&nbsp; [Portfolio](https://legend-akshat.vercel.app/)
 
-<img src="assets/footer.svg" alt="End of transmission — Legendary OS" width="100%" />
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="" />

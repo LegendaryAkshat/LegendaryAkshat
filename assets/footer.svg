@@ -1,46 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="84" viewBox="0 0 960 84" role="img" aria-label="End of transmission — Legendary OS">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="116" viewBox="0 0 480 58" shape-rendering="crispEdges">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="50%" stop-color="#0d1526"/>
-      <stop offset="100%" stop-color="#130f29"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b102d"/>
+      <stop offset=".5" stop-color="#34307c"/>
+      <stop offset=".74" stop-color="#ba5792"/>
+      <stop offset=".87" stop-color="#ff9a79"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#42f5d1"/>
-      <stop offset="50%" stop-color="#60a5fa"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#ffcca3"/>
+      <stop offset=".38" stop-color="#8d85ea"/>
+      <stop offset="1" stop-color="#38c3d1"/>
     </linearGradient>
+    <path id="pine" d="M0 0h1v4h1v3h1v2H2v2h2v2h1v1H3v2h2v2h2v2H4v2h2v2h2v2H1v4H0v-4h-7v-2h2v-2h2v-2h-3v-2h2v-2h2v-2h-2v-1h1v-2h2V9h-1V7h1V4h1z"/>
+    <path id="star" d="M0 0h1v2h2v1H1v2H0V3h-2V2h2z"/>
+    <pattern id="stars" width="129" height="29" patternUnits="userSpaceOnUse">
+      <path fill="#c4ccff" d="M10 3h1v1h-1zM27 22h1v1h-1zM44 7h1v1h-1zM54 11h1v1h-1zM92 19h1v1h-1zM101 4h1v1h-1zM117 24h1v1h-1z"/>
+    </pattern>
   </defs>
-
-  <rect x="1" y="1" width="958" height="82" rx="14" fill="url(#bg)" stroke="#2a3954" stroke-width="1.5"/>
-  <rect x="28" y="14" width="904" height="2" rx="1" fill="url(#accent)" fill-opacity="0.7"/>
-
-  <circle cx="42" cy="48" r="4" fill="#42f5d1">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="58" y="52" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#cbd5e1" letter-spacing="1.4">END OF TRANSMISSION // MEASURE IT · EXPLAIN IT · KEEP BUILDING</text>
-
-  <!-- Mini signal bars -->
-  <g transform="translate(866, 36)">
-    <rect x="0" y="12" width="4" height="10" rx="1.5" fill="#42f5d1" fill-opacity="0.6">
-      <animate attributeName="height" values="8;18;8" dur="1.6s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="14;4;14" dur="1.6s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="9" y="6" width="4" height="16" rx="1.5" fill="#42f5d1">
-      <animate attributeName="height" values="16;6;16" dur="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="6;16;6" dur="1.4s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="18" y="10" width="4" height="12" rx="1.5" fill="#a78bfa">
-      <animate attributeName="height" values="10;20;10" dur="1.8s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="12;2;12" dur="1.8s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="27" y="4" width="4" height="18" rx="1.5" fill="#a78bfa" fill-opacity="0.75">
-      <animate attributeName="height" values="18;8;18" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="4;14;4" dur="1.5s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="36" y="12" width="4" height="10" rx="1.5" fill="#42f5d1" fill-opacity="0.8">
-      <animate attributeName="height" values="6;16;6" dur="1.7s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="16;6;16" dur="1.7s" repeatCount="indefinite"/>
-    </rect>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .beacon { animation: blink 3s ease-in-out infinite }
+      @keyframes blink { 50% { opacity: .25 } }
+    }
+  </style>
+  <rect width="480" height="58" fill="url(#sky)"/>
+  <rect width="480" height="32" fill="url(#stars)"/>
+  <g fill="#fff5d2">
+    <use xlink:href="#star" x="97" y="7"/>
+    <use xlink:href="#star" x="326" y="14"/>
+    <use xlink:href="#star" x="442" y="6"/>
+    <use xlink:href="#star" x="201" y="18" class="beacon"/>
+  </g>
+  <path fill="#f3b6c8" d="M202 19h3v-1h3v-1h3v-1h3v-1h3v-1h4v-1h4v-1h4v1h-3v1h-4v1h-3v1h-3v1h-3v1h-3v1h-3v1h-5z"/>
+  <path fill="#8f62bb" d="M0 21h38v-2h16v-2h11v2h11v2h6v1H0zM111 29h12v-2h16v-2h8v-1h14v2h7v1h8v2zM281 29h15v-2h20v-2h17v2h13v2zM403 18h15v-2h18v-2h14v2h10v2h20v2h-77z"/>
+  <path fill="#ff9b98" d="M171 35h39v-1h12v2h-51zM252 38h40v1h-40zM298 33h62v1h-62zM378 25h64v1h-64z"/>
+  <!-- Three ridgelines around the lake -->
+  <path fill="#45409a" d="M0 22h55v-4h10v3h8v3h6v2h7v3h9v2h8v4h17v1h14v3h8v-3h8v-3h9v-2h9v3h7v2h5v2h8v2h10v2h16v2h23v-2h9v-2h10v-2h8v2h9v2h17v-3h11v-3h9v-2h10v-3h9v2h12v2h9v-3h10v-3h9v-3h8v-2h9v-2h8v2h9v3h5v2h16v-4h12v-4h9v-4h8v-4h6v3h13v3h18v30H0z"/>
+  <path fill="#8c7ccd" d="M43 22h12v-4h10v3h8v3h6v2h-8v-2h-9v-2h-6v2H43zM148 36h5v-3h6v-2h9v3h7v2h-8v-2h-9v2zM368 27h9v-3h9v-2h8v2h9v3h-14v-2h-6v2z"/>
+  <path fill="#252c69" d="M0 22h51v4h10v3h15v2h12v4h10v4h25v-2h8v-3h9v3h8v3h8v3h15v2h26v1h28v2h39v-2h22v-3h14v-2h17v-4h10v-3h11v-3h9v2h9v4h25v-4h17v-4h17v-4h24v-4h41v37H0z"/>
+  <path fill="url(#lake)" d="M178 48h125v10H178z"/>
+  <path fill="#121e4a" d="M0 31h60v4h18v2h24v5h31v2h30v3h16v2h27v1h16v1h-19v2h-8v2h9v3H0zM480 24h-48v6h-25v4h-25v3h-20v3h-10v3h-36v2h-12v2h-25v2h-12v2h18v2h-21v2h-6v3h222z"/>
+  <path fill="#a7faff" d="M209 54h20v1h-20zM236 51h19v1h-19zM225 56h13v1h-13zM261 53h5v1h-5z"/>
+  <path fill="#ffca85" d="M113 41h2v1h-2zM123 42h3v1h-3zM170 46h2v1h-2zM182 48h4v1h-4zM191 47h1v1h-1zM290 47h2v1h-2zM324 42h3v1h-3zM336 41h2v1h-2zM346 42h1v1h-1z"/>
+  <!-- Relay tower -->
+  <path fill="#090e29" d="M371 13h1v8h2v2h-1v6h1v6h2v5h-3v-4h-3v4h-3v-5h2v-6h1v-6h-1v-2h2z"/>
+  <path class="beacon" fill="#ff755f" d="M370 11h3v3h-3zM371 25h1v2h-1z"/>
+  <g fill="#080f28">
+    <path d="M0 34h39v4h19v4h27v3h16v3h21v3h28v1h12v2h18v2h24v2H0zM480 31h-18v3h-21v4h-27v4h-19v3h-35v3h-24v3h-19v2h-13v2h-27v2h-20v1h223z"/>
+    <use xlink:href="#pine" transform="translate(4 8) scale(1.4)"/>
+    <use xlink:href="#pine" x="17" y="18"/>
+    <use xlink:href="#pine" transform="translate(33 5) scale(1.4)"/>
+    <use xlink:href="#pine" x="48" y="25"/>
+    <use xlink:href="#pine" x="69" y="20"/>
+    <use xlink:href="#pine" x="83" y="29"/>
+    <use xlink:href="#pine" x="395" y="20"/>
+    <use xlink:href="#pine" x="409" y="26"/>
+    <use xlink:href="#pine" transform="translate(423 9) scale(1.3)"/>
+    <use xlink:href="#pine" x="440" y="18"/>
+    <use xlink:href="#pine" transform="translate(460 3) scale(1.5)"/>
+    <use xlink:href="#pine" x="474" y="13"/>
   </g>
 </svg>
