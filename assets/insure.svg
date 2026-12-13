@@ -1,1 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b16"/><stop offset="1" stop-color="#15102c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#24314a" stroke-opacity=".45"/></pattern><linearGradient id="accent"><stop stop-color="#42f5d1"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="1" y="1" width="958" height="284" rx="18" fill="url(#bg)" stroke="#334155"/><rect x="2" y="2" width="956" height="282" rx="18" fill="url(#grid)"/><text x="28" y="35" font-family="monospace" font-size="15" font-weight="400" fill="#42f5d1">02 / EXPLAINABLE ML</text><text x="28" y="87" font-family="monospace" font-size="37" font-weight="700" fill="#f8fafc">InsureIQ</text><text x="28" y="118" font-family="monospace" font-size="17" font-weight="400" fill="#a78bfa">Python + XGBoost + SHAP + FastAPI</text><rect x="28" y="145" width="292" height="55" rx="8" fill="#101c2d" stroke="#334155"/><text x="40" y="179" font-family="monospace" font-size="17" font-weight="700" fill="#42f5d1">90.05% coverage</text><rect x="334" y="145" width="292" height="55" rx="8" fill="#101c2d" stroke="#334155"/><text x="346" y="179" font-family="monospace" font-size="17" font-weight="700" fill="#42f5d1">$2,629.69 MAE</text><rect x="640" y="145" width="292" height="55" rx="8" fill="#101c2d" stroke="#334155"/><text x="652" y="179" font-family="monospace" font-size="17" font-weight="700" fill="#42f5d1">201 held-out samples</text><text x="28" y="235" font-family="monospace" font-size="16" font-weight="400" fill="#cbd5e1">Prediction intervals / model explanations / containerized stack</text><text x="28" y="267" font-family="monospace" font-size="14" font-weight="400" fill="#a78bfa">OPEN REPOSITORY  &gt;</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-label="InsureIQ — Explainable medical-cost prediction with XGBoost and SHAP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="100%" stop-color="#130f29"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="250" rx="16" fill="url(#bg)" stroke="#2a3954" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#grid)"/>
+  <rect x="2" y="2" width="956" height="248" rx="15" fill="url(#glow)"/>
+  <rect x="1" y="28" width="4" height="196" rx="2" fill="#a78bfa"/>
+
+  <!-- Left column -->
+  <rect x="32" y="24" width="208" height="22" rx="11" fill="#17132f" stroke="#3b2f66"/>
+  <text x="44" y="39" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#a78bfa" letter-spacing="1">MODULE 02 · EXPLAINABLE ML</text>
+
+  <text x="32" y="84" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">InsureIQ</text>
+  <text x="32" y="109" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#cbd5e1">Medical-cost prediction with SHAP explanations &amp; CI-tested APIs.</text>
+
+  <!-- KPI strip -->
+  <g transform="translate(32, 130)">
+    <text x="0" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#42f5d1">90.05%</text>
+    <text x="0" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">COVERAGE</text>
+
+    <line x1="120" y1="4" x2="120" y2="42" stroke="#24314a"/>
+    <text x="140" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#a78bfa">$2,629.69</text>
+    <text x="140" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">HELD-OUT MAE</text>
+
+    <line x1="306" y1="4" x2="306" y2="42" stroke="#24314a"/>
+    <text x="326" y="22" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#f8fafc">201</text>
+    <text x="326" y="40" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">HELD-OUT SAMPLES</text>
+  </g>
+
+  <!-- Tech pills -->
+  <g transform="translate(32, 198)">
+    <rect x="0" y="0" width="66" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="11" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">Python</text>
+
+    <rect x="74" y="0" width="74" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="85" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#42f5d1">XGBoost</text>
+
+    <rect x="156" y="0" width="56" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="168" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#a78bfa">SHAP</text>
+
+    <rect x="220" y="0" width="76" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="232" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">FastAPI</text>
+
+    <rect x="304" y="0" width="90" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="315" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" fill="#e2e8f0">Postgres</text>
+
+    <text x="414" y="16" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#a78bfa">OPEN REPO -&gt;</text>
+  </g>
+
+  <!-- Right SHAP attribution & calibration panel -->
+  <g transform="translate(590, 24)">
+    <rect x="0" y="0" width="338" height="204" rx="12" fill="#050811" stroke="#24314a"/>
+    <line x1="0" y1="30" x2="338" y2="30" stroke="#1b263b"/>
+    <text x="14" y="20" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">SHAP FEATURE ATTRIBUTION // CI</text>
+    <circle cx="318" cy="15" r="3.5" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Zero baseline -->
+    <line x1="176" y1="42" x2="176" y2="144" stroke="#334155" stroke-dasharray="3 3"/>
+
+    <!-- Feature bars -->
+    <text x="16" y="61" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">smoker</text>
+    <rect x="176" y="49" width="126" height="14" rx="4" fill="#a78bfa" fill-opacity="0.85">
+      <animate attributeName="width" values="110;128;110" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="16" y="86" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">age</text>
+    <rect x="176" y="74" width="84" height="14" rx="4" fill="#a78bfa" fill-opacity="0.65"/>
+
+    <text x="16" y="111" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">bmi</text>
+    <rect x="176" y="99" width="54" height="14" rx="4" fill="#42f5d1" fill-opacity="0.75"/>
+
+    <text x="16" y="136" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">region</text>
+    <rect x="132" y="124" width="44" height="14" rx="4" fill="#42f5d1" fill-opacity="0.55"/>
+
+    <!-- Interval calibration gauge -->
+    <line x1="16" y1="156" x2="322" y2="156" stroke="#1b263b"/>
+    <text x="16" y="175" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">PREDICTION INTERVAL</text>
+    <text x="272" y="175" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#42f5d1">90.05%</text>
+    <rect x="16" y="184" width="306" height="6" rx="3" fill="#101c2d"/>
+    <rect x="16" y="184" width="275" height="6" rx="3" fill="#42f5d1"/>
+  </g>
+</svg>

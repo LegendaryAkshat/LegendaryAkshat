@@ -1,1 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b16"/><stop offset="1" stop-color="#15102c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#24314a" stroke-opacity=".45"/></pattern><linearGradient id="accent"><stop stop-color="#42f5d1"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="1" y="1" width="958" height="348" rx="18" fill="url(#bg)" stroke="#334155"/><rect x="2" y="2" width="956" height="346" rx="18" fill="url(#grid)"/><text x="32" y="38" font-family="monospace" font-size="15" font-weight="400" fill="#42f5d1">LEGENDARY.OS  /  ENGINEERING WORKSPACE</text><text x="32" y="115" font-family="monospace" font-size="58" font-weight="700" fill="#f8fafc">AKSHAT YADAV</text><text x="35" y="151" font-family="monospace" font-size="20" font-weight="400" fill="#a78bfa">AI / SOFTWARE / SYSTEMS ENGINEERING</text><text x="35" y="195" font-family="monospace" font-size="17" font-weight="400" fill="#cbd5e1">I build systems that make complexity understandable.</text><text x="35" y="253" font-family="monospace" font-size="16" font-weight="400" fill="#42f5d1">&gt; boot --profile legendaryakshat</text><text x="35" y="280" font-family="monospace" font-size="15" font-weight="400" fill="#cbd5e1">&gt; modules: machine learning | backend | legacy analysis</text><text x="35" y="307" font-family="monospace" font-size="15" font-weight="400" fill="#42f5d1">&gt; status: building, learning, iterating</text><circle cx="815" cy="142" r="45" fill="none" stroke="#42f5d1" stroke-opacity=".35" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 815 142" to="360 815 142" dur="15.0s" repeatCount="indefinite"/></circle><circle cx="815" cy="142" r="70" fill="none" stroke="#42f5d1" stroke-opacity=".35" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 815 142" to="360 815 142" dur="23.333333333333332s" repeatCount="indefinite"/></circle><circle cx="815" cy="142" r="95" fill="none" stroke="#42f5d1" stroke-opacity=".35" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 815 142" to="360 815 142" dur="31.666666666666668s" repeatCount="indefinite"/></circle><path d="M815 102L850 162H780Z" fill="none" stroke="#a78bfa" stroke-width="3"/><rect x="385" y="294" width="9" height="17" fill="#42f5d1"><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></rect><rect x="32" y="328" width="896" height="3" fill="url(#accent)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-label="Legendary OS engineering workspace — Akshat Yadav">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="55%" stop-color="#0a1022"/>
+      <stop offset="100%" stop-color="#140f2d"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="0.81" cy="0.54" r="0.34">
+      <stop offset="0%" stop-color="#42f5d1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#42f5d1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.15" cy="0.85" r="0.35">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#42f5d1"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#334155" fill-opacity="0.7"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="958" height="378" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="958" height="378" rx="18" fill="url(#bg)" stroke="#2a3954" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="958" height="378" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="378" fill="url(#glowMint)"/>
+    <rect x="1" y="1" width="958" height="378" fill="url(#glowViolet)"/>
+
+    <!-- Top OS chrome bar -->
+    <rect x="1" y="1" width="958" height="38" fill="#090f1d" fill-opacity="0.9"/>
+    <line x1="1" y1="39" x2="959" y2="39" stroke="#24314a" stroke-width="1"/>
+    <circle cx="26" cy="20" r="5" fill="#42f5d1"/>
+    <circle cx="44" cy="20" r="5" fill="#a78bfa"/>
+    <circle cx="62" cy="20" r="5" fill="#334155"/>
+    <text x="84" y="24" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12.5" fill="#94a3b8" letter-spacing="1.2">LEGENDARY.OS // v2.0 — tty1</text>
+
+    <!-- Live status pill -->
+    <rect x="772" y="10" width="164" height="20" rx="10" fill="#0f1d2e" stroke="#244057"/>
+    <circle cx="787" cy="20" r="3.5" fill="#42f5d1">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="798" y="24" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1" letter-spacing="0.8">ONLINE · INDIA</text>
+
+    <!-- Left identity & terminal -->
+    <rect x="34" y="60" width="290" height="24" rx="12" fill="#101c2d" stroke="#2a3d5a"/>
+    <text x="48" y="76" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#42f5d1" letter-spacing="1.1">OPERATOR // SYSTEMS &amp; APPLIED ML</text>
+
+    <text x="34" y="138" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">AKSHAT YADAV</text>
+    <rect x="34" y="150" width="220" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="34" y="179" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#a78bfa" letter-spacing="0.6">AI  /  SOFTWARE  /  SYSTEMS ENGINEERING</text>
+    <text x="34" y="206" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">I build systems that make complexity understandable.</text>
+
+    <!-- Terminal console card -->
+    <rect x="34" y="228" width="540" height="112" rx="10" fill="#050811" fill-opacity="0.92" stroke="#24314a"/>
+    <line x1="34" y1="252" x2="574" y2="252" stroke="#1b263b" stroke-width="1"/>
+    <text x="48" y="244" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#64748b">boot-sequence.sh</text>
+    <text x="506" y="244" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#42f5d1">PID 1024</text>
+
+    <text x="48" y="274" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13.5" fill="#42f5d1">$</text>
+    <text x="64" y="274" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13.5" fill="#e2e8f0">boot --profile legendaryakshat --mode explainable</text>
+
+    <text x="48" y="298" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">&gt; modules:</text>
+    <text x="134" y="298" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" fill="#cbd5e1">applied-ml  |  backend-apis  |  cobol-jcl-analysis</text>
+
+    <text x="48" y="322" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">&gt; status:</text>
+    <text x="128" y="322" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" fill="#42f5d1">building, measuring, iterating</text>
+    <rect x="378" y="309" width="8.5" height="16" rx="1.5" fill="#42f5d1">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right telemetry radar & neural core -->
+    <g transform="translate(772, 186)">
+      <!-- Subtle crosshairs -->
+      <line x1="-130" y1="0" x2="130" y2="0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+      <line x1="0" y1="-120" x2="0" y2="120" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+
+      <!-- Outer calibrated ring -->
+      <circle cx="0" cy="0" r="106" fill="none" stroke="#24314a" stroke-width="1"/>
+      <circle cx="0" cy="0" r="96" fill="none" stroke="#42f5d1" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="14 8 3 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Middle counter-rotating violet ring -->
+      <circle cx="0" cy="0" r="72" fill="none" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="38 18 12 18">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Inner fast arc -->
+      <circle cx="0" cy="0" r="48" fill="none" stroke="#42f5d1" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="22 28">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Radar pulse -->
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#42f5d1" stroke-width="1.5">
+        <animate attributeName="r" values="20;94" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Geometric prism core -->
+      <polygon points="0,-34 30,18 -30,18" fill="#0d172a" fill-opacity="0.9" stroke="#a78bfa" stroke-width="2"/>
+      <polygon points="0,34 30,-18 -30,-18" fill="none" stroke="#42f5d1" stroke-opacity="0.75" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="6" fill="#42f5d1"/>
+      <circle cx="0" cy="0" r="11" fill="none" stroke="#42f5d1" stroke-opacity="0.5"/>
+
+      <!-- Orbiting telemetry nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="96" cy="0" r="4" fill="#42f5d1"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="180 0 0" to="-180 0 0" dur="11s" repeatCount="indefinite"/>
+        <circle cx="72" cy="0" r="3.5" fill="#a78bfa"/>
+      </g>
+
+      <!-- Micro labels around HUD -->
+      <rect x="-148" y="-114" width="96" height="22" rx="6" fill="#0d1526" stroke="#2a3d5a"/>
+      <text x="-138" y="-99" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#42f5d1">ML · SHAP/XGB</text>
+
+      <rect x="48" y="-114" width="98" height="22" rx="6" fill="#0d1526" stroke="#2a3d5a"/>
+      <text x="58" y="-99" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#a78bfa">AST · COBOL</text>
+
+      <rect x="-148" y="96" width="112" height="22" rx="6" fill="#0d1526" stroke="#2a3d5a"/>
+      <text x="-138" y="111" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">API · FASTAPI</text>
+
+      <rect x="44" y="96" width="102" height="22" rx="6" fill="#0d1526" stroke="#2a3d5a"/>
+      <text x="54" y="111" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" fill="#42f5d1">SYS · RUST</text>
+    </g>
+
+    <!-- Bottom accent bar -->
+    <rect x="34" y="362" width="892" height="3" rx="1.5" fill="url(#accent)" fill-opacity="0.85"/>
+  </g>
+</svg>
