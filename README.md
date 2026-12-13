@@ -1,24 +1,91 @@
-# 💫 About Me:
-🔭 **I’m currently working on:** AI-powered applications, intelligent automation, financial reconciliation systems, and RELIQ IDE — a mainframe dependency and change-impact analysis workbench.<br><br>👯 **I’m looking to collaborate on:** Open-source AI/ML projects, agentic AI systems, enterprise modernization, backend engineering, and developer tools.<br><br>🤝 **I’m looking for help with:** Scalable system architecture, distributed computing, production-grade AI agents, and legacy-to-cloud modernization.<br><br>🌱 **I’m currently learning:** Advanced data structures and algorithms, LLM orchestration, RAG, MLOps, system design, and cloud-native architecture.<br><br>💬 **Ask me about:** Python, Generative AI, machine learning, REST APIs, explainable AI, intelligent automation, and COBOL/JCL dependency analysis.<br><br>⚡ **Fun fact:** I enjoy turning complex real-world problems into practical software solutions — from financial trading systems to legacy code analysis tools.
+<div align="center">
 
+<img src="assets/boot.svg" alt="Legendary OS engineering workspace — Akshat Yadav" width="100%" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=LegendaryAkshat&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=LegendaryAkshat&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=LegendaryAkshat&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-42f5d1?style=for-the-badge&logo=vercel&logoColor=07101c)](https://legend-akshat.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-a78bfa?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/legend-akshat/) [![Email](https://img.shields.io/badge/CONTACT-172554?style=for-the-badge&logo=gmail)](mailto:akshat143rc@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=LegendaryAkshat&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## `/01` — Mission control
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=LegendaryAkshat&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I am a computer science graduate building software at the intersection of machine learning, backend engineering and legacy-system analysis. I care about reproducibility, explainability and understanding the systems I build.
 
----
-[![](https://komarev.com/ghpvc/?username=LegendaryAkshat&icon=0&color=0)](https://visitcount.itsvg.in)
+```yaml
+operator: LegendaryAkshat
+base: India
+primary_language: Python
+engineering_focus: [AI/ML, backend, developer tools, automation]
+exploring: [agentic AI, RAG, distributed systems, modernization]
+principle: "Measure it. Explain it. Make it reproducible."
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `/02` — Project modules
+
+[![Project module](assets/reliq.svg)](https://github.com/LegendaryAkshat/Reliq-IDE)
+
+Indexes COBOL and JCL and traces direct and transitive dependencies. Reports unresolved references with revision and index metadata.
+
+[Repository](https://github.com/LegendaryAkshat/Reliq-IDE) · [Interactive demo](https://legendaryakshat.github.io/Reliq-IDE/)
+
+[![Project module](assets/insure.svg)](https://github.com/LegendaryAkshat/InsureIQ)
+
+Explainable medical-cost prediction with XGBoost, SHAP, PostgreSQL, Next.js and automated CI tests.
+
+[Repository](https://github.com/LegendaryAkshat/InsureIQ) · [Interactive demo](https://legendaryakshat.github.io/InsureIQ-Demo/)
+
+[![Project module](assets/trading.svg)](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot)
+
+Paper trading with signal accuracy improving from 30.6% to 41.9% on a small held-out sample. Simulated return after costs, not live investment performance.
+
+[Repository](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot) · [Interactive demo](https://legendaryakshat.github.io/Agentic-AI-Trading-Bot/)
+
+## `/03` — Architecture lab
+
+```mermaid
+flowchart LR
+    A[Raw data or source code] --> B[Normalize and index]
+    B --> C[Analyze or predict]
+    C --> D[Validate results]
+    D --> E[Explain and report]
+    D -. feedback .-> B
+```
+
+## `/04` — Toolchain
+
+| Layer | Technologies |
+|---|---|
+| Core | Python · Rust · Java · TypeScript · JavaScript · SQL · Bash |
+| ML | XGBoost · SHAP · scikit-learn · NumPy · Pandas |
+| Applications | FastAPI · Flask · React · Next.js · Streamlit |
+| Persistence | PostgreSQL · MySQL · SQLite |
+| Infrastructure | AWS · Google Cloud fundamentals · Docker · Linux · GitHub Actions |
+| Engineering | Git · Postman · OpenAPI · automated testing |
+| Exploration | Ollama · C/C++ fundamentals · COBOL/JCL source analysis |
+
+<details>
+<summary>Expand learning roadmap</summary>
+
+- Agentic AI and retrieval-augmented generation
+- Distributed systems and system design
+- MLOps and model evaluation
+- Legacy-to-cloud modernization patterns
+
+</details>
+
+## `/05` — Repository telemetry
+
+<div align="center">
+<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=LegendaryAkshat&amp;show_icons=true&amp;hide_border=true&amp;bg_color=070b16&amp;title_color=42f5d1&amp;text_color=cbd5e1&amp;icon_color=a78bfa" />
+<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=LegendaryAkshat&amp;theme=dark&amp;hide_border=true" />
+<img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=LegendaryAkshat&amp;bg_color=070b16&amp;color=42f5d1&amp;line=a78bfa&amp;point=ffffff&amp;hide_border=true" />
+</div>
+
+## `/06` — Open channel
+
+Interested in collaborating on AI applications, developer tooling and reliable backend systems. [Explore my repositories](https://github.com/LegendaryAkshat?tab=repositories) or [connect on LinkedIn](https://www.linkedin.com/in/legend-akshat/).
+
+<div align="center">
+
+`END OF TRANSMISSION // KEEP BUILDING`
+
+</div>
