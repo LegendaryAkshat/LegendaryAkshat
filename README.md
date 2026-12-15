@@ -65,7 +65,7 @@ I’m **Akshat Yadav**, a computer science graduate based in India. I build tool
 
 Follow each row from input to output. Dotted arrows show where I’d start debugging.
 
-<img src="assets/architecture.svg" width="100%" alt="RELIQ traces two programs that depend on TAXCALC. InsureIQ covers 181 of 201 test charges. The AAPL demo ends with $998.50 after six simulated fills." />
+<img src="assets/architecture.svg" width="100%" alt="TestSphere compares retries and traces checkout failures. RELIQ traces two programs that depend on TAXCALC. InsureIQ covers 181 of 201 test charges. The AAPL demo ends with $998.50 after six simulated fills." />
 
 <details>
 <summary><strong>Mermaid diagram and source code</strong></summary>
@@ -73,26 +73,31 @@ Follow each row from input to output. Dotted arrows show where I’d start debug
 ```mermaid
 flowchart LR
     subgraph Input["1 · Ingestion"]
+        A0["Store requests"]
         A1["COBOL + JCL"]
         A2["Medical charges"]
         A3["Quotes + news"]
     end
 
     subgraph Engine["2 · Analysis & modeling"]
+        B0["Compare attempts"]
         B1["Build call graph"]
         B2["Fit + calibrate"]
         B3["Simulate trades"]
     end
 
     subgraph Verify["3 · Verification & output"]
+        C0["Trace HTTP failures"]
         C1["Trace callers"]
         C2["Check coverage"]
         C3["Reconcile fills"]
     end
 
+    A0 --> B0 --> C0
     A1 --> B1 --> C1
     A2 --> B2 --> C2
     A3 --> B3 --> C3
+    C0 -.-> B0
     C1 -.-> B1
     C2 -.-> B2
     C3 -.-> B3
@@ -101,6 +106,8 @@ flowchart LR
     style Engine fill:#101630,stroke:#444e7e,color:#ecebff
     style Verify fill:#101630,stroke:#444e7e,color:#ecebff
     linkStyle default stroke:#8693bf,stroke-width:1.5px
+    classDef testsphere fill:#102950,stroke:#76caff,color:#d3eeff
+    class A0,B0,C0 testsphere
     classDef reliq fill:#10343e,stroke:#52e6d4,color:#c1fff7
     classDef insure fill:#2d2552,stroke:#b59aff,color:#eee5ff
     classDef trading fill:#412936,stroke:#ffae82,color:#ffe2cc
@@ -109,6 +116,7 @@ flowchart LR
     class A3,B3,C3 trading
 ```
 
+- **TestSphere** saves [each attempt](https://github.com/LegendaryAkshat/TestSphere/blob/main/testsphere/suite.py) so the service owner can compare failed requests with successful retries.
 - **RELIQ** uses a [reverse index](https://github.com/LegendaryAkshat/Reliq-IDE/blob/main/demo/sample.mjs) to walk from a changed program back to its callers.
 - **InsureIQ** uses separate records to set the interval width and [measure coverage across groups](https://github.com/LegendaryAkshat/InsureIQ/blob/main/docs/evaluation.json).
 - **AAPL** uses [expanding training windows](https://github.com/LegendaryAkshat/Agentic-AI-Trading-Bot/blob/main/compare_aapl.py) to select a model, then tests both candidates on the same unseen quotes.
@@ -123,9 +131,10 @@ flowchart LR
 | <img src="assets/toolchain/chip.svg" width="28" align="middle" alt="" /> **Machine learning** | <kbd>XGBoost</kbd> <kbd>SHAP</kbd> <kbd>scikit-learn</kbd> <kbd>NumPy</kbd> <kbd>pandas</kbd> |
 | <img src="assets/toolchain/window.svg" width="28" align="middle" alt="" /> **Apps and APIs** | <kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Streamlit</kbd> <kbd>OpenAPI</kbd> |
 | <img src="assets/toolchain/storage.svg" width="28" align="middle" alt="" /> **Storage** | <kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>MySQL</kbd> |
-| <img src="assets/toolchain/rocket.svg" width="28" align="middle" alt="" /> **Delivery** | <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>AWS</kbd> <kbd>GitHub Actions</kbd> <kbd>Git</kbd> <kbd>Postman</kbd> |
+| <img src="assets/toolchain/window.svg" width="28" align="middle" alt="" /> **Test automation** | <kbd>Selenium</kbd> <kbd>Pytest</kbd> <kbd>Appium</kbd> <kbd>Allure</kbd> <kbd>Postman</kbd> |
+| <img src="assets/toolchain/rocket.svg" width="28" align="middle" alt="" /> **Delivery** | <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>AWS</kbd> <kbd>GitHub Actions</kbd> <kbd>Jenkins</kbd> <kbd>Git</kbd> |
 
-> **Currently exploring** how AI agents navigate code using dependency graphs and how to spot model drift.
+> **Currently exploring** how AI agents navigate dependency graphs, how to spot model drift and how to use Ollama to suggest the next troubleshooting step.
 
 <details>
 <summary><strong>GitHub activity and languages</strong></summary>
@@ -141,7 +150,7 @@ flowchart LR
 ## <img src="assets/channel.svg" width="25" alt="" /> Open channel
 
 <p align="center">
-  <strong>Working on a tricky codebase or a model that’s hard to explain?</strong><br/>
+  <strong>Working on a tricky codebase, a flaky test or a model that’s hard to explain?</strong><br/>
   I’d love to hear what you’re building.
 </p>
 
