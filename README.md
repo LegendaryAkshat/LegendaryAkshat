@@ -9,9 +9,32 @@
   <a href="mailto:akshat143rc@gmail.com"><strong>Email</strong></a>
 </p>
 
-I’m **Akshat**, a computer science graduate based in India. I build tools in **Python** and **Rust** that let you trace a result back to the code, data, or model behind it.
+I’m **Akshat Yadav**, a computer science graduate based in India. I build tools in **Python**, **Rust** and **React** that help people investigate software failures, trace dependencies and understand model predictions. My work in customer support shapes how I approach engineering. I start with what someone saw, reproduce it and give the team evidence they can use.
 
 ## <img src="assets/modules.svg" width="25" alt="" /> Project modules
+
+<a href="https://legendaryakshat.github.io/TestSphere/">
+  <img src="assets/testsphere.svg" width="100%" alt="TestSphere · Checkout diagnostics with Selenium, Pytest and Appium. All 35 platform tests passed. Three shipping checks recovered on retry and three checkout checks failed in the fault simulation." />
+</a>
+
+> **What does a passing retry hide?** In my simulated store, delivery estimates recovered from HTTP 503. Checkout returned 502 twice in Chrome, Edge and the REST API. Open a check to compare request IDs, screenshots and replays, or follow the [customer workshop](https://github.com/LegendaryAkshat/TestSphere/blob/main/docs/customer-workshop.md) to reproduce the incident.<br/>
+> [**Repository**](https://github.com/LegendaryAkshat/TestSphere) &nbsp;·&nbsp; [**Interactive report →**](https://legendaryakshat.github.io/TestSphere/)
+
+[![TestSphere tests and Selenium Grid](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/ci.yml/badge.svg)](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/ci.yml)
+[![Appium, Jenkins and Ollama](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/integrations.yml/badge.svg)](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/integrations.yml)
+
+<details>
+<summary><strong>See the dashboard and verification results</strong></summary>
+
+[![TestSphere dashboard comparing twelve Chrome, Edge and REST checks](https://raw.githubusercontent.com/LegendaryAkshat/TestSphere/main/docs/dashboard.png)](https://legendaryakshat.github.io/TestSphere/)
+
+- **35 platform tests** passed. The [healthy control](https://github.com/LegendaryAkshat/TestSphere/blob/main/example/healthy.md) passed all 12 checks on the first attempt.
+- **4 mobile checks** passed on an [Android 14 emulator](https://github.com/LegendaryAkshat/TestSphere/blob/main/example/android.md). I also built a [BrowserStack Automate workflow](https://github.com/LegendaryAkshat/TestSphere/blob/main/.github/workflows/browserstack.yml). Real-device verification is pending.
+- **Jenkins and GitHub Actions** publish test evidence. A local Ollama model suggests the next diagnostic check while the runner retains the original verdict.
+
+</details>
+
+<br/>
 
 <a href="https://github.com/LegendaryAkshat/Reliq-IDE">
   <img src="assets/reliq.svg" width="100%" alt="RELIQ IDE · COBOL and JCL dependency explorer. The payroll sample has 5 programs, 2 callers affected by TAXCALC and 2 unresolved calls." />
