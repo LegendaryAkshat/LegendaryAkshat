@@ -18,7 +18,7 @@ I’m **Akshat Yadav**, a computer science graduate based in India. I build tool
 </a>
 
 > **What does a passing retry hide?** In my simulated store, delivery estimates recovered from HTTP 503. Checkout returned 502 twice in Chrome, Edge and the REST API. Open a check to compare request IDs, screenshots and replays, or follow the [customer workshop](https://github.com/LegendaryAkshat/TestSphere/blob/main/docs/customer-workshop.md) to reproduce the incident.<br/>
-> [**Repository**](https://github.com/LegendaryAkshat/TestSphere) &nbsp;·&nbsp; [**Interactive report →**](https://legendaryakshat.github.io/TestSphere/)
+> [**Case study**](https://legend-akshat.vercel.app/projects/testsphere) &nbsp;·&nbsp; [**Repository**](https://github.com/LegendaryAkshat/TestSphere) &nbsp;·&nbsp; [**Interactive report →**](https://legendaryakshat.github.io/TestSphere/)
 
 [![TestSphere tests and Selenium Grid](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/ci.yml/badge.svg)](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/ci.yml)
 [![Appium, Jenkins and Ollama](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/integrations.yml/badge.svg)](https://github.com/LegendaryAkshat/TestSphere/actions/workflows/integrations.yml)
