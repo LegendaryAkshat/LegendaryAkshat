@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">VoiceFlow AI · Voice and chat support</title>
+  <desc id="desc">An earbud claim moves from confirmation to specialist approval in the same conversation. Median demo startup fell from 7.73 to 1.03 seconds. Both engines matched on 26 turns.</desc>
+  <defs>
+    <radialGradient id="sky" cx="87%" cy="110%" r="80%">
+      <stop stop-color="#752561"/>
+      <stop offset=".62" stop-color="#141b45"/>
+      <stop offset="1" stop-color="#0b102b"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#262f58" stroke-opacity=".6"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; fill: #cbd3f8; font-size: 14px }
+    .accent { fill: #ff96c1 }
+    .label { letter-spacing: 1.7px; font-weight: 700; font-size: 16px }
+    .name, .summary, .value { font-family: 'Segoe UI', system-ui, sans-serif }
+    .name { font-size: 46px; font-weight: 750; letter-spacing: -1.4px; fill: #fff6eb }
+    .summary { font-size: 18px }
+    .value { font-size: 27px; font-weight: 700; fill: #ff96c1; letter-spacing: -.6px }
+    .metrics { letter-spacing: .35px }
+    .stack rect { fill: #191f44; stroke: #3a4371 }
+    .stack text { fill: #edf0ff; text-anchor: middle }
+    .panel-title { font-weight: 700; letter-spacing: 1px; fill: #ebeaff }
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: twinkle 3.5s ease-in-out infinite }
+      @keyframes twinkle { 50% { opacity: .35 } }
+      .pulse { animation: trace 2.4s linear infinite }
+      @keyframes trace { to { stroke-dashoffset: -60 } }
+    }
+    @media (max-width: 560px) {
+      .panel, .summary, .stack { display: none }
+      .heading { transform: translate(-18px, -14px) scale(1.7) }
+      .metrics { transform: translate(-18px, -106px) scale(1.7) }
+      .metrics text:not(.value) { font-size: 15px }
+    }
+  </style>
+
+  <rect x="1" y="1" width="958" height="274" rx="12" fill="url(#sky)" stroke="#343e72" stroke-width="2"/>
+  <g fill="#91a3ff" opacity=".6">
+    <path d="M336 20h2v2h-2zM410 52h3v3h-3zM365 74h2v2h-2zM464 32h2v2h-2zM519 109h2v2h-2zM485 146h3v3h-3zM521 210h3v3h-3zM549 81h2v2h-2zM458 260h2v2h-2zM943 202h3v3h-3zM784 12h3v3h-3zM602 262h3v3h-3z"/>
+    <path d="M502 50h3v6h6v3h-6v6h-3v-6h-6v-3h6zM536 19h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#c9daff" class="spark"/>
+  </g>
+
+  <g class="heading">
+    <path class="accent" d="M43 23h4v5h4v4h5v4h-5v4h-4v5h-4v-5h-4v-4h-5v-4h5v-4h4z"/>
+    <path d="M43 32h4v4h-4z" fill="#fff"/>
+    <text class="label accent" x="68" y="40">02 / VOICE AND CHAT SUPPORT</text>
+    <text class="name" x="32" y="95">VoiceFlow AI</text>
+    <text class="summary" x="34" y="125">One conversation from first question to specialist review</text>
+  </g>
+  <g class="metrics">
+    <path d="M180 157v45M351 157v45" stroke="#404870"/>
+    <text class="value" x="34" y="178">1.03 s</text>
+    <text x="34" y="201">STARTUP TIME</text>
+    <text class="value" x="202" y="178">26 / 26</text>
+    <text x="202" y="201">TURNS MATCHED</text>
+    <text class="value" x="373" y="178">10 / 10</text>
+    <text x="373" y="201">BROWSER TESTS</text>
+  </g>
+  <g class="stack">
+    <rect x="34" y="224" width="70" height="28" rx="5"/><text x="69" y="243">Python</text>
+    <rect x="112" y="224" width="76" height="28" rx="5"/><text x="150" y="243">FastAPI</text>
+    <rect x="196" y="224" width="94" height="28" rx="5"/><text x="243" y="243">LangGraph</text>
+    <rect x="298" y="224" width="48" height="28" rx="5"/><text x="322" y="243">MCP</text>
+    <rect x="354" y="224" width="76" height="28" rx="5"/><text x="392" y="243">LiveKit</text>
+    <rect x="438" y="224" width="76" height="28" rx="5"/><text x="476" y="243">Next.js</text>
+  </g>
+  <g class="panel" transform="translate(560 24)">
+    <rect width="374" height="228" rx="9" fill="#080e27" stroke="#485383"/>
+    <rect y="40" width="374" height="178" fill="url(#grid)"/>
+    <path d="M0 40h374" stroke="#333c63"/>
+    <text class="panel-title" x="18" y="26">WARRANTY / ORDER #1038</text>
+    <path class="spark" stroke="#ff96c1" stroke-width="3" d="M324 18v6m6-12v18m6-21v24m6-19v14m6-18v22m6-16v10"/>
+    <path stroke="#4e4576" stroke-width="2" d="M28 62V157"/>
+    <path class="pulse" stroke="#ff96c1" stroke-width="2" stroke-dasharray="5 15" d="M28 62V157"/>
+    <g stroke-width="2" fill="#111533">
+      <circle cx="28" cy="63" r="6" stroke="#ff96c1"/>
+      <circle cx="28" cy="109" r="6" stroke="#76caff"/>
+      <circle cx="28" cy="155" r="6" stroke="#59f2dc"/>
+    </g>
+    <text x="47" y="68" style="fill:#ff96c1">Customer</text><text x="139" y="68">“My left earbud is silent.”</text>
+    <text x="47" y="114" style="fill:#76caff">Nova</text><text x="139" y="114">Confirm warranty claim?</text>
+    <text x="47" y="160" style="fill:#59f2dc">Operator</text><text x="139" y="160">Claim approved</text>
+    <path d="M18 181h338" stroke="#323b68"/>
+    <text x="18" y="208" class="accent">STARTUP</text>
+    <text x="113" y="208">7.73 s → 1.03 s</text>
+    <text x="356" y="208" text-anchor="end" style="fill:#59f2dc">−87%</text>
+  </g>
+</svg>
