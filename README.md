@@ -4,7 +4,9 @@
 
 <p align="center">
   <a href="https://legend-akshat.vercel.app/"><strong>Portfolio</strong></a> ✦
-  <a href="https://github.com/LegendaryAkshat?tab=repositories"><strong>Repos</strong></a>
+  <a href="https://github.com/LegendaryAkshat?tab=repositories"><strong>Repos</strong></a> ✦
+  <a href="https://www.linkedin.com/in/legend-akshat/"><strong>LinkedIn</strong></a> ✦
+  <a href="mailto:akshat143rc@gmail.com"><strong>Email</strong></a>
 </p>
 
 I’m **Akshat Yadav**, a computer science graduate based in India. I build tools in **Python**, **Rust** and **React** that help people resolve support requests, investigate software failures, trace dependencies and understand model predictions. My work in customer support shapes how I approach engineering. I start with what someone saw, reproduce it and give the team evidence they can use.
@@ -185,6 +187,8 @@ flowchart LR
 </p>
 
 <p align="center">
+  <a href="mailto:akshat143rc@gmail.com"><img src="assets/contact/email.svg" width="288" alt="akshat143rc@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/legend-akshat/"><img src="assets/contact/linkedin.svg" width="141" alt="LinkedIn" /></a>
   <a href="https://legend-akshat.vercel.app/"><img src="assets/contact/portfolio.svg" width="141" alt="Portfolio" /></a>
 </p>
 
