@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">ResolveIQ · Furniture warranty investigations</title>
+  <desc id="desc">The model classified 166 of 220 wood photos correctly. A fictional chair claim compares a ₹650 part with a ₹6,490 chair.</desc>
+  <defs>
+    <radialGradient id="sky" cx="87%" cy="110%" r="80%">
+      <stop stop-color="#184e96"/>
+      <stop offset=".62" stop-color="#141b45"/>
+      <stop offset="1" stop-color="#0b102b"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#262f58" stroke-opacity=".6"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; fill: #cbd3f8; font-size: 14px }
+    .accent { fill: #62e6ce }
+    .label { letter-spacing: 1.7px; font-weight: 700; font-size: 16px }
+    .name, .summary, .value { font-family: 'Segoe UI', system-ui, sans-serif }
+    .name { font-size: 46px; font-weight: 750; letter-spacing: -1.4px; fill: #fff6eb }
+    .summary { font-size: 18px }
+    .value { font-size: 27px; font-weight: 700; fill: #62e6ce; letter-spacing: -.6px }
+    .metrics { letter-spacing: .35px }
+    .stack rect { fill: #191f44; stroke: #3a4371 }
+    .stack text { fill: #edf0ff; text-anchor: middle }
+    .panel-title { font-weight: 700; letter-spacing: 1px; fill: #ebeaff }
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: twinkle 3.5s ease-in-out infinite }
+      @keyframes twinkle { 50% { opacity: .35 } }
+      .pulse { animation: trace 2.4s linear infinite }
+      @keyframes trace { to { stroke-dashoffset: -60 } }
+    }
+    @media (max-width: 560px) {
+      .panel, .summary, .stack { display: none }
+      .heading { transform: translate(-18px, -14px) scale(1.7) }
+      .metrics { transform: translate(-18px, -106px) scale(1.7) }
+      .metrics text:not(.value) { font-size: 15px }
+    }
+  </style>
+
+  <rect x="1" y="1" width="958" height="274" rx="12" fill="url(#sky)" stroke="#343e72" stroke-width="2"/>
+  <g fill="#91a3ff" opacity=".6">
+    <path d="M336 20h2v2h-2zM410 52h3v3h-3zM365 74h2v2h-2zM464 32h2v2h-2zM519 109h2v2h-2zM485 146h3v3h-3zM521 210h3v3h-3zM549 81h2v2h-2zM458 260h2v2h-2zM943 202h3v3h-3zM784 12h3v3h-3zM602 262h3v3h-3z"/>
+    <path d="M502 50h3v6h6v3h-6v6h-3v-6h-6v-3h6zM536 19h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#c9daff" class="spark"/>
+  </g>
+
+  <g class="heading">
+    <path class="accent" d="M43 23h4v5h4v4h5v4h-5v4h-4v5h-4v-5h-4v-4h-5v-4h5v-4h4z"/>
+    <path d="M43 32h4v4h-4z" fill="#fff"/>
+    <text class="label accent" x="68" y="40">01 / WARRANTY INVESTIGATIONS</text>
+    <text class="name" x="32" y="95">ResolveIQ</text>
+    <text class="summary" x="34" y="125">Compare a part replacement with a full return</text>
+  </g>
+
+  <g class="metrics">
+    <path d="M180 157v45M351 157v45" stroke="#404870"/>
+    <text class="value" x="34" y="178">20</text>
+    <text x="34" y="201">SAMPLE CLAIMS</text>
+    <text class="value" x="202" y="178">7</text>
+    <text x="202" y="201">PRODUCTS</text>
+    <text class="value" x="373" y="178">166 / 220</text>
+    <text x="373" y="201">PHOTOS CORRECT</text>
+  </g>
+  <g class="stack">
+    <rect x="34" y="224" width="70" height="28" rx="5"/><text x="69" y="243">Python</text>
+    <rect x="112" y="224" width="88" height="28" rx="5"/><text x="156" y="243">FastAPI</text>
+    <rect x="208" y="224" width="70" height="28" rx="5"/><text x="243" y="243">OCR</text>
+    <rect x="286" y="224" width="134" height="28" rx="5"/><text x="353" y="243">Computer vision</text>
+  </g>
+  <g class="panel" transform="translate(560 24)">
+    <rect width="374" height="228" rx="9" fill="#080e27" stroke="#485383"/>
+    <rect y="40" width="374" height="178" fill="url(#grid)"/>
+    <path d="M0 40h374M18 180h338" stroke="#333c63"/>
+    <text class="panel-title" x="18" y="26">SAMPLE CLAIM / FRONT LEG</text>
+    <circle class="spark accent" cx="348" cy="21" r="5"/>
+    <g stroke="#b4c6ff" stroke-width="5" stroke-linejoin="round" fill="#223059">
+      <path d="M32 112V58L92 70V124Z M32 112L92 124L137 103L77 92Z"/>
+      <path d="M32 112v39M137 103v40M77 122v10"/>
+      <path d="M92 124v40" stroke="#62e6ce" stroke-width="8"/>
+    </g>
+    <path class="pulse" d="M100 150H152V79H176" stroke="#62e6ce" fill="none" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="186" y="84">Front leg</text><text x="352" y="84" text-anchor="end" class="accent">₹650</text>
+    <rect x="186" y="96" width="17" height="7" rx="3" fill="#62e6ce"/>
+    <text x="186" y="136">Chair</text><text x="352" y="136" text-anchor="end">₹6,490</text>
+    <rect x="186" y="148" width="166" height="7" rx="3" fill="#8898db"/>
+    <text x="18" y="208">Estimated price difference</text><text class="accent" x="352" y="208" text-anchor="end">₹5,840</text>
+  </g>
+</svg>

@@ -13,6 +13,21 @@ I’m **Akshat Yadav**, a computer science graduate based in India. I build tool
 
 ## <img src="assets/modules.svg" width="25" alt="" /> Project modules
 
+<a href="https://legendaryakshat.github.io/ResolveIQ/">
+  <img src="assets/resolveiq.svg" width="100%" alt="ResolveIQ · Investigate furniture warranty claims using photos, invoices and stock. Try 20 fictional claims across seven products." />
+</a>
+
+> **Does a cracked leg mean replacing the whole chair?** In this sample order, the front leg costs ₹650 and the chair costs ₹6,490. Run the claim, then mark the original part unavailable to see why a manager needs to review the substitute.<br/>
+> [**Case study**](https://legend-akshat.vercel.app/projects/resolveiq) &nbsp;·&nbsp; [**Repository**](https://github.com/LegendaryAkshat/ResolveIQ) &nbsp;·&nbsp; [**Live investigation →**](https://legendaryakshat.github.io/ResolveIQ/)
+
+<details>
+<summary>Photo evaluation and walkthrough</summary>
+
+- The model correctly classified [166 of 220 held-out wood photos](https://github.com/LegendaryAkshat/ResolveIQ/blob/main/docs/surface-evaluation.md), including 104 of 138 damaged surfaces. Unclear photos go to a reviewer.
+- [Watch the walkthrough](https://legendaryakshat.github.io/ResolveIQ/resolveiq.mp4) or [read the sample repair report](https://legendaryakshat.github.io/ResolveIQ/repair.pdf).
+
+</details>
+
 <a href="https://legendaryakshat.github.io/TestSphere/">
   <img src="assets/testsphere.svg" width="100%" alt="TestSphere · Checkout diagnostics with Selenium, Pytest and Appium. All 35 platform tests passed. Three shipping checks recovered on retry and three checkout checks failed in the fault simulation." />
 </a>
@@ -88,7 +103,7 @@ I’m **Akshat Yadav**, a computer science graduate based in India. I build tool
 
 Follow each row from input to output. Dotted arrows show where I’d start debugging.
 
-<img src="assets/architecture.svg" width="100%" alt="TestSphere compares retries and traces checkout failures. VoiceFlow AI checks warranty coverage and sends a confirmed claim to a specialist. RELIQ traces two programs that depend on TAXCALC. InsureIQ covers 181 of 201 test charges. The AAPL demo ends with $998.50 after six simulated fills." />
+<img src="assets/architecture.svg" width="100%" alt="ResolveIQ checks stock for a replacement leg. TestSphere compares retries and traces checkout failures. VoiceFlow AI checks warranty coverage and sends a confirmed claim to a specialist. RELIQ traces two programs that depend on TAXCALC. InsureIQ covers 181 of 201 test charges. The AAPL demo ends with $998.50 after six simulated fills." />
 
 <details>
 <summary><strong>Mermaid diagram and source code</strong></summary>
@@ -146,6 +161,7 @@ flowchart LR
     class A3,B3,C3 trading
 ```
 
+- **ResolveIQ** [checks the evidence](https://github.com/LegendaryAkshat/ResolveIQ/blob/main/docs/engineering.md) against the catalog, warranty and stock before drafting a reply. Conflicting order numbers trigger specialist review.
 - **TestSphere** saves [each attempt](https://github.com/LegendaryAkshat/TestSphere/blob/main/testsphere/suite.py) so the service owner can compare failed requests with successful retries.
 - **VoiceFlow AI** uses [LangGraph](https://github.com/LegendaryAkshat/VoiceFlowAI/blob/main/voiceflow/agent.py) to route requests and [MCP tools](https://github.com/LegendaryAkshat/VoiceFlowAI/blob/main/voiceflow/actions.py) to check orders and submit confirmed claims for review.
 - **RELIQ** uses a [reverse index](https://github.com/LegendaryAkshat/Reliq-IDE/blob/main/demo/sample.mjs) to walk from a changed program back to its callers.

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="610" viewBox="0 0 960 610" role="img" aria-labelledby="title desc">
-  <title id="title">Architecture lab · Five projects from input to verification</title>
-  <desc id="desc">TestSphere compares HTTP responses across retries. VoiceFlow AI checks warranty coverage and submits a confirmed claim for specialist review. RELIQ traces COBOL callers. InsureIQ checks coverage across medical charges. AAPL reconciles simulated trades. Dotted paths return to the calculation to investigate.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="718" viewBox="0 0 960 718" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture lab · Six projects from input to verification</title>
+  <desc id="desc">ResolveIQ checks warranty claims. TestSphere compares HTTP responses across retries. VoiceFlow AI checks warranty coverage and submits a confirmed claim for specialist review. RELIQ traces COBOL callers. InsureIQ checks coverage across medical charges. AAPL reconciles simulated trades. Dotted paths return to the calculation to investigate.</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2="1">
       <stop stop-color="#090f2b"/>
@@ -60,8 +60,8 @@
     }
   </style>
 
-  <rect x="1" y="1" width="958" height="608" rx="12" fill="url(#sky)" stroke="#394577" stroke-width="2"/>
-  <rect x="12" y="56" width="936" height="542" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="716" rx="12" fill="url(#sky)" stroke="#394577" stroke-width="2"/>
+  <rect x="12" y="56" width="936" height="650" fill="url(#grid)"/>
   <path d="M16 54h928" stroke="#414d81" stroke-width="2"/>
   <g class="wide" shape-rendering="crispEdges">
     <path transform="translate(26 21) scale(2)" fill="#a9b6ff" d="M1 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM3 2h2v1h-2zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM0 4h2v1h-2zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h3v1h-3zM8 0h1v1h-1zM7 1h2v1h-2zM8 2h1v1h-1zM8 3h1v1h-1zM8 4h1v1h-1zM8 5h1v1h-1zM7 6h3v1h-3z"/>
@@ -77,7 +77,34 @@
     <text x="805" y="39">Output</text>
   </g>
 
-  <g class="testsphere" transform="translate(0 70)">
+  <g color="#62e6ce" transform="translate(0 70)">
+    <use xlink:href="#path"/>
+    <g class="wide">
+      <g transform="translate(44 16)" shape-rendering="crispEdges">
+        <path d="M2 4h46v36H2z" fill="#0b1935" stroke="currentColor" stroke-width="3"/>
+        <path d="M3 12h43M8 8h3m3 0h3" stroke="#9ce4ff" stroke-width="2"/>
+        <path d="M9 25l10 9 20-17" stroke="currentColor" stroke-width="4" fill="none"/>
+      </g>
+      <g class="project">
+        <text x="107" y="33" class="name">ResolveIQ</text>
+        <text x="107" y="57" class="example">Claim photos</text>
+      </g>
+      <text x="480" y="33">Check part and stock</text>
+      <text class="example" x="480" y="57">Front leg in stock</text>
+      <text x="805" y="33">Recommend repair</text>
+      <text class="example" x="805" y="57">₹650 replacement leg</text>
+    </g>
+    <g class="small">
+      <text class="data" x="155" y="32">ResolveIQ</text>
+      <text x="155" y="64">Photos</text>
+      <text x="480" y="32">Check</text>
+      <text x="480" y="64">stock</text>
+      <text x="805" y="32">Offer</text>
+      <text x="805" y="64">repair</text>
+    </g>
+  </g>
+
+  <g class="testsphere" transform="translate(0 178)">
     <use xlink:href="#path"/>
     <g class="wide">
       <g transform="translate(44 16)" shape-rendering="crispEdges">
@@ -106,7 +133,7 @@
   </g>
 
   <!-- VoiceFlow AI -->
-  <g class="voiceflow" transform="translate(0 178)">
+  <g class="voiceflow" transform="translate(0 286)">
     <use xlink:href="#path"/>
     <g class="wide">
       <g transform="translate(43 15)" shape-rendering="crispEdges">
@@ -133,7 +160,7 @@
   </g>
 
   <!-- RELIQ IDE -->
-  <g class="reliq" transform="translate(0 286)">
+  <g class="reliq" transform="translate(0 394)">
     <use xlink:href="#path"/>
     <g class="wide">
       <g transform="translate(43 14.25) scale(2.5)" shape-rendering="crispEdges">
@@ -167,7 +194,7 @@
   </g>
 
   <!-- InsureIQ -->
-  <g class="insure" transform="translate(0 394)">
+  <g class="insure" transform="translate(0 502)">
     <use xlink:href="#path"/>
     <g class="wide">
       <g transform="translate(43 14.25) scale(2.5)" shape-rendering="crispEdges">
@@ -202,7 +229,7 @@
   </g>
 
   <!-- AAPL replay -->
-  <g class="trading" transform="translate(0 502)">
+  <g class="trading" transform="translate(0 610)">
     <use xlink:href="#path"/>
     <g class="wide">
       <g transform="translate(43 14.25) scale(2.5)" shape-rendering="crispEdges">
